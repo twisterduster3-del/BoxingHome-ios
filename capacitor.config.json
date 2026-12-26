@@ -1,0 +1,9 @@
+{
+  "appId": "com.boxinghome.app",
+  "appName": "Boxing Home",
+  "webDir": "dist/public",
+  "backgroundColor": "#0a0b0d",
+  "ios": {
+    "contentInset": "automatic"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "boxing-home-ios",
+  "version": "0.6.2",
+  "private": true,
+  "description": "Preparação iOS do Boxing Home a partir do bundle web extraído do APK original.",
+  "scripts": {
+    "sync:ios": "cap sync ios",
+    "open:ios": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "@capacitor/ios": "^7.4.3"
+  }
+}

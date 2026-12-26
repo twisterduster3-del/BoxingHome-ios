@@ -1,0 +1,3321 @@
+{
+ "title": "Boxing Home — catálogo de movimentos",
+ "language": "pt-BR",
+ "version": 1,
+ "model": {
+  "visibleCount": 75,
+  "groups": 5,
+  "itemsPerGroup": 10,
+  "equipmentModes": [
+   "no_equipment",
+   "bar_support"
+  ],
+  "note": "Há 75 opções: 15 de empurrar, 15 de puxar (10 com variante por modo e 5 avançadas só com barra), 15 de inferiores, 15 de core e 15 de cardio e footwork."
+ },
+ "modes": {
+  "no_equipment": "Peso corporal, chão e parede. Em puxar, usar auto-resistência e ativação escapular; isso não equivale a uma remada com carga externa.",
+  "bar_support": "Somente barra ou apoio de tração realmente fixo, instalado e capaz de suportar o peso corporal. Alguns exercícios indicam uma barra baixa ou acesso seguro à posição inicial."
+ },
+ "groups": [
+  {
+   "id": "push",
+   "label": "Empurrar",
+   "items": [
+    {
+     "id": "push-01",
+     "name": "Flexão na parede",
+     "level": "iniciante",
+     "cue": "Mãos na parede na altura do peito; corpo alinhado. Flexione os cotovelos e aproxime o peito sem deixar o quadril cair.",
+     "next": "Afaste gradualmente os pés da parede; depois passe à flexão de joelhos.",
+     "support": "Parede firme.",
+     "caution": "",
+     "obj": "Aprender o padrão da flexão com carga baixa.",
+     "caps": [
+      "força de empurrar",
+      "resistência muscular",
+      "controle do tronco"
+     ],
+     "musc": "peitoral, deltoide anterior, tríceps e core",
+     "start": "Em pé, de frente para a parede, mãos na altura do peito e um pouco além dos ombros, corpo alinhado.",
+     "steps": [
+      "Dê um passo atrás e incline o corpo, mantendo-o reto.",
+      "Flexione os cotovelos até aproximar o peito da parede.",
+      "Empurre a parede até estender os braços.",
+      "Mantenha abdômen firme e quadril alinhado."
+     ],
+     "breath": "Inspire na descida e expire ao empurrar.",
+     "errors": [
+      "Quadril projetado para a frente",
+      "Cotovelos muito abertos"
+     ],
+     "fixes": [
+      "Contraia abdômen e glúteos",
+      "Aponte os cotovelos a cerca de 45° do tronco"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Reduza a amplitude, o número de repetições e o tempo, e descanse mais entre as séries.",
+     "progression": "Afaste gradualmente os pés da parede; depois passe à flexão de joelhos.",
+     "dose": "2 a 3 séries de 10 a 15 repetições."
+    },
+    {
+     "id": "push-02",
+     "name": "Flexão de joelhos",
+     "level": "iniciante",
+     "cue": "Mãos sob os ombros; joelhos no chão e linha reta dos joelhos à cabeça. Desça controlando e empurre o chão.",
+     "next": "Faça a descida apoiada nos pés e volte pelos joelhos; depois tente a flexão completa.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Construir força de empurrar mantendo a técnica da flexão completa.",
+     "caps": [
+      "força de empurrar",
+      "resistência muscular",
+      "controle do tronco"
+     ],
+     "musc": "peitoral, deltoide anterior, tríceps e core",
+     "start": "Mãos sob os ombros, joelhos no chão, linha reta dos joelhos à cabeça.",
+     "steps": [
+      "Contraia abdômen e glúteos.",
+      "Desça o peito com controle.",
+      "Mantenha os cotovelos a cerca de 45° do tronco.",
+      "Empurre o chão até estender os braços."
+     ],
+     "breath": "Inspire na descida e expire ao empurrar.",
+     "errors": [
+      "Quadril caído",
+      "Cabeça projetada à frente"
+     ],
+     "fixes": [
+      "Mantenha a linha reta dos joelhos à cabeça",
+      "Olhe para o chão, com o pescoço alinhado"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Se estiver difícil, volte para “Flexão na parede” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Faça a descida apoiada nos pés e volte pelos joelhos; depois tente a flexão completa.",
+     "dose": "3 séries de 6 a 12 repetições."
+    },
+    {
+     "id": "push-03",
+     "name": "Flexão negativa",
+     "level": "iniciante–base",
+     "cue": "Comece em prancha alta; desça em 3–5 segundos. Apoie os joelhos para retornar, sem despencar.",
+     "next": "Aumente o controle da descida; em seguida tente repetições completas.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Ganhar força na fase de descida, que prepara a flexão tradicional.",
+     "caps": [
+      "força de empurrar",
+      "resistência muscular",
+      "controle do tronco"
+     ],
+     "musc": "peitoral, deltoide anterior, tríceps e core",
+     "start": "Prancha alta, mãos sob os ombros e corpo em linha reta.",
+     "steps": [
+      "Contraia abdômen e glúteos.",
+      "Desça em 3 a 5 segundos.",
+      "Ao chegar embaixo, apoie os joelhos.",
+      "Volte à posição inicial pelos joelhos e repita."
+     ],
+     "breath": "Inspire na descida e expire ao empurrar.",
+     "errors": [
+      "Descer rápido demais",
+      "Perder o alinhamento do quadril"
+     ],
+     "fixes": [
+      "Conte os segundos mentalmente",
+      "Reduza o tempo de descida ou a amplitude"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Se estiver difícil, volte para “Flexão de joelhos” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente o controle da descida; em seguida tente repetições completas.",
+     "dose": "3 a 5 séries de 3 a 6 repetições."
+    },
+    {
+     "id": "push-04",
+     "name": "Flexão tradicional",
+     "level": "base",
+     "cue": "Mãos sob ou pouco além dos ombros; mantenha tronco e quadril alinhados. Desça até uma amplitude confortável e empurre.",
+     "next": "Aumente primeiro repetições limpas; depois use tempo lento ou pausa.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Fortalecer o empurrar com o peso do corpo em uma execução completa.",
+     "caps": [
+      "força de empurrar",
+      "resistência muscular",
+      "controle do tronco"
+     ],
+     "musc": "peitoral, deltoide anterior, tríceps e core",
+     "start": "Prancha alta, mãos sob ou pouco além dos ombros, corpo em linha reta.",
+     "steps": [
+      "Contraia abdômen e glúteos.",
+      "Desça até aproximar o peito do chão.",
+      "Mantenha os cotovelos a cerca de 45° do tronco.",
+      "Empurre o chão até estender os braços sem travar com força."
+     ],
+     "breath": "Inspire na descida e expire ao empurrar.",
+     "errors": [
+      "Quadril caído ou elevado",
+      "Cotovelos abertos a 90°"
+     ],
+     "fixes": [
+      "Faça a linha reta da cabeça aos calcanhares",
+      "Aproxime os cotovelos do tronco"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Se estiver difícil, volte para “Flexão negativa” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente primeiro repetições limpas; depois use tempo lento ou pausa.",
+     "dose": "3 séries de 5 a 10 repetições."
+    },
+    {
+     "id": "push-05",
+     "name": "Flexão com descida lenta",
+     "level": "base",
+     "cue": "Faça a flexão tradicional contando 3 segundos na descida; suba sem perder o alinhamento.",
+     "next": "Quando controlar todas as repetições, acrescente uma pausa curta no fundo.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Aumentar o controle e o tempo sob tensão na descida.",
+     "caps": [
+      "força de empurrar",
+      "resistência muscular",
+      "controle do tronco"
+     ],
+     "musc": "peitoral, deltoide anterior, tríceps e core",
+     "start": "Posição de flexão, corpo em linha reta.",
+     "steps": [
+      "Desça contando 3 segundos.",
+      "Mantenha o corpo alinhado durante toda a descida.",
+      "Suba sem perder o alinhamento.",
+      "Repita no mesmo ritmo."
+     ],
+     "breath": "Inspire na descida e expire ao empurrar.",
+     "errors": [
+      "Descer rápido nas últimas repetições",
+      "Perder o alinhamento do quadril"
+     ],
+     "fixes": [
+      "Reduza o número de repetições para manter o tempo",
+      "Apoie os joelhos se o corpo perder a linha"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Se estiver difícil, volte para “Flexão tradicional” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Quando controlar todas as repetições, acrescente uma pausa curta no fundo.",
+     "dose": "3 séries de 4 a 8 repetições."
+    },
+    {
+     "id": "push-06",
+     "name": "Flexão com pausa",
+     "level": "base",
+     "cue": "Desça com controle, pause por 1 segundo numa amplitude confortável e suba sem relaxar o tronco.",
+     "next": "Amplie a pausa até 2 segundos, mantendo a mesma técnica.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Aumentar a força na parte mais difícil do movimento e o controle do ombro.",
+     "caps": [
+      "força de empurrar",
+      "resistência muscular",
+      "controle do tronco"
+     ],
+     "musc": "peitoral, deltoide anterior, tríceps e core",
+     "start": "Posição de flexão, mãos sob os ombros.",
+     "steps": [
+      "Desça com controle.",
+      "Pause 1 segundo na amplitude confortável.",
+      "Suba sem tomar impulso.",
+      "Mantenha o corpo alinhado."
+     ],
+     "breath": "Inspire na descida e expire ao empurrar.",
+     "errors": [
+      "Pausar com o quadril caído",
+      "Subir de forma brusca"
+     ],
+     "fixes": [
+      "Contraia abdômen e glúteos durante a pausa",
+      "Suba empurrando o chão de forma contínua"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Se estiver difícil, volte para “Flexão com descida lenta” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Amplie a pausa até 2 segundos, mantendo a mesma técnica.",
+     "dose": "3 séries de 4 a 8 repetições."
+    },
+    {
+     "id": "push-07",
+     "name": "Flexão com mãos próximas",
+     "level": "intermediário",
+     "cue": "Mãos um pouco mais próximas que os ombros — não é necessário juntar os dedos. Cotovelos acompanham o tronco.",
+     "next": "Comece de joelhos se necessário; avance para a versão completa sem dor no punho.",
+     "support": "Chão.",
+     "caution": "Reduza a proximidade das mãos se houver desconforto no punho ou cotovelo.",
+     "obj": "Aumentar a demanda dos tríceps e do controle dos cotovelos.",
+     "caps": [
+      "força de empurrar",
+      "resistência muscular",
+      "controle do tronco"
+     ],
+     "musc": "tríceps, peitoral, deltoide anterior e core",
+     "start": "Prancha alta com as mãos um pouco mais próximas que os ombros.",
+     "steps": [
+      "Contraia abdômen e glúteos.",
+      "Desça mantendo os cotovelos junto às costelas.",
+      "Suba empurrando o chão.",
+      "Mantenha punhos alinhados com os antebraços."
+     ],
+     "breath": "Inspire na descida e expire ao empurrar.",
+     "errors": [
+      "Mãos juntas demais, com dor no punho",
+      "Cotovelos abertos"
+     ],
+     "fixes": [
+      "Afaste as mãos até ficar confortável",
+      "Mantenha os cotovelos perto do tronco"
+     ],
+     "safety": "Reduza a proximidade das mãos se houver desconforto no punho ou cotovelo.",
+     "beginner": "Se estiver difícil, volte para “Flexão com pausa” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Comece de joelhos se necessário; avance para a versão completa sem dor no punho.",
+     "dose": "3 séries de 4 a 8 repetições."
+    },
+    {
+     "id": "push-08",
+     "name": "Flexão pike",
+     "level": "intermediário",
+     "cue": "Quadril elevado formando um V invertido; flexione os cotovelos e leve a cabeça em direção ao chão entre as mãos.",
+     "next": "Aumente a amplitude pouco a pouco; não force a posição do ombro.",
+     "support": "Chão.",
+     "caution": "Pare se houver dor no ombro ou no punho.",
+     "obj": "Treinar o empurrar vertical e a força dos ombros.",
+     "caps": [
+      "força de empurrar",
+      "resistência muscular",
+      "controle do tronco"
+     ],
+     "musc": "deltoides, tríceps, trapézio e core",
+     "start": "Posição de V invertido, quadril elevado, mãos na largura dos ombros.",
+     "steps": [
+      "Eleve o quadril, formando um V invertido.",
+      "Flexione os cotovelos e leve a cabeça entre as mãos.",
+      "Empurre o chão e volte ao V.",
+      "Mantenha o pescoço relaxado."
+     ],
+     "breath": "Inspire na descida e expire ao empurrar.",
+     "errors": [
+      "Joelhos flexionados demais",
+      "Bater a cabeça no chão"
+     ],
+     "fixes": [
+      "Caminhe os pés mais perto das mãos e mantenha os joelhos quase estendidos",
+      "Controle a descida e pare antes do chão"
+     ],
+     "safety": "Pare se houver dor no ombro ou no punho.",
+     "beginner": "Se estiver difícil, volte para “Flexão com mãos próximas” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente a amplitude pouco a pouco; não force a posição do ombro.",
+     "dose": "3 séries de 4 a 8 repetições."
+    },
+    {
+     "id": "push-09",
+     "name": "Flexão arqueiro — amplitude curta",
+     "level": "avançado",
+     "cue": "Abra as mãos além dos ombros; transfira parte do peso para um braço e mantenha o outro mais estendido. Alterne os lados.",
+     "next": "Aumente a transferência de peso gradualmente; mantenha amplitude curta até controlar o movimento.",
+     "support": "Chão.",
+     "caution": "Exercício avançado; não force o ombro nem o punho.",
+     "obj": "Treinar a força unilateral parcial e a estabilidade dos ombros.",
+     "caps": [
+      "força de empurrar",
+      "resistência muscular",
+      "controle do tronco"
+     ],
+     "musc": "peitoral, tríceps, deltoide anterior e core",
+     "start": "Posição de flexão com as mãos mais afastadas que os ombros.",
+     "steps": [
+      "Transfira parte do peso para um braço.",
+      "Desça de forma curta e controlada.",
+      "Empurre o chão e volte ao centro.",
+      "Alterne o lado."
+     ],
+     "breath": "Inspire na descida e expire ao empurrar.",
+     "errors": [
+      "Perder o controle do quadril",
+      "Descer demais"
+     ],
+     "fixes": [
+      "Reduza a amplitude e o peso transferido",
+      "Mantenha o abdômen firme"
+     ],
+     "safety": "Exercício avançado; não force o ombro nem o punho.",
+     "beginner": "Se estiver difícil, volte para “Flexão pike” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente a transferência de peso gradualmente; mantenha amplitude curta até controlar o movimento.",
+     "dose": "3 séries de 3 a 6 repetições por lado."
+    },
+    {
+     "id": "push-10",
+     "name": "Flexão com inclinação à frente",
+     "level": "avançado",
+     "cue": "Na posição de flexão, leve os ombros só um pouco à frente dos punhos e faça uma flexão curta, mantendo o corpo firme.",
+     "next": "Progrida em inclinação mínima e amplitude, uma variável por vez.",
+     "support": "Chão.",
+     "caution": "Exercício avançado; interrompa se o punho ou ombro doer.",
+     "obj": "Aumentar o trabalho dos ombros e do core na flexão.",
+     "caps": [
+      "força de empurrar",
+      "resistência muscular",
+      "controle do tronco"
+     ],
+     "musc": "deltoide anterior, peitoral, tríceps e core",
+     "start": "Posição de flexão, ombros um pouco à frente dos punhos.",
+     "steps": [
+      "Leve os ombros um pouco à frente das mãos.",
+      "Desça com controle.",
+      "Suba mantendo o corpo alinhado.",
+      "Evite sobrecarregar os punhos."
+     ],
+     "breath": "Inspire na descida e expire ao empurrar.",
+     "errors": [
+      "Ombros muito à frente, com dor no punho",
+      "Perder o alinhamento"
+     ],
+     "fixes": [
+      "Reduza a inclinação e a amplitude",
+      "Mantenha o abdômen firme"
+     ],
+     "safety": "Exercício avançado; interrompa se o punho ou ombro doer.",
+     "beginner": "Se estiver difícil, volte para “Flexão arqueiro — amplitude curta” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Progrida em inclinação mínima e amplitude, uma variável por vez.",
+     "dose": "3 séries de 3 a 6 repetições."
+    },
+    {
+     "id": "push-11",
+     "name": "Flexão de um braço (One Arm Push-Up)",
+     "level": "avançado",
+     "cue": "Pés bem afastados e uma mão atrás das costas; desça com o tronco estável e empurre com um braço só.",
+     "next": "Aproxime os pés aos poucos e aumente a descida lenta.",
+     "support": "Chão firme e antiderrapante.",
+     "caution": "Exige muita força e estabilidade; pare se sentir dor no ombro ou no punho.",
+     "obj": "Desenvolver força unilateral de empurrar e controle anti-rotação do tronco.",
+     "caps": [
+      "força unilateral",
+      "estabilidade do tronco",
+      "controle do ombro"
+     ],
+     "musc": "peitoral, deltoide anterior, tríceps, serrátil e core",
+     "start": "Prancha alta com os pés bem afastados, uma mão sob o ombro e a outra atrás das costas.",
+     "steps": [
+      "Contraia abdômen e glúteos e mantenha os quadris paralelos ao chão.",
+      "Desça com o cotovelo junto ao tronco, a cerca de 45°.",
+      "Evite girar o tronco durante a descida.",
+      "Empurre o chão até estender o braço.",
+      "Troque de lado após as repetições."
+     ],
+     "breath": "Expire ao empurrar e inspire na descida.",
+     "errors": [
+      "Girar o tronco e o quadril",
+      "Descer rápido e perder o controle",
+      "Cotovelo muito aberto"
+     ],
+     "fixes": [
+      "Afaste mais os pés e contraia o abdômen",
+      "Desça em 3 segundos",
+      "Mantenha o cotovelo junto ao tronco"
+     ],
+     "safety": "Alta exigência para ombro e punho; aqueça antes e pare se sentir dor.",
+     "beginner": "Apoie a mão de apoio em um degrau e toque levemente o chão com a outra mão.",
+     "progression": "Aproxime os pés e faça a descida em 4 segundos.",
+     "dose": "3 a 5 séries de 1 a 5 repetições por lado.",
+     "prereq": "Pré-requisito: 10 flexões tradicionais e flexão arqueiro. Assistência: toque leve da outra mão no chão ou mão de apoio em um degrau.",
+     "anim": "x2d-flexao-um-braco"
+    },
+    {
+     "id": "push-12",
+     "name": "Flexão diamante (Diamond Push-Up)",
+     "level": "avançado",
+     "cue": "Mãos juntas formando um diamante sob o peito e cotovelos junto às costelas.",
+     "next": "Faça a descida lenta ou eleve os pés.",
+     "support": "Chão firme e antiderrapante.",
+     "caution": "Pode sobrecarregar punhos e cotovelos; se doer, afaste as mãos.",
+     "obj": "Aumentar a demanda dos tríceps e o controle dos cotovelos.",
+     "caps": [
+      "força de empurrar",
+      "resistência muscular",
+      "controle do tronco"
+     ],
+     "musc": "tríceps, peitoral, deltoide anterior e core",
+     "start": "Prancha alta com as mãos juntas sob o peito, polegares e indicadores formando um diamante.",
+     "steps": [
+      "Contraia abdômen e glúteos.",
+      "Desça mantendo os cotovelos junto às costelas.",
+      "Aproxime o peito das mãos sem deixar o quadril cair.",
+      "Empurre o chão até estender os braços.",
+      "Mantenha o corpo em linha reta."
+     ],
+     "breath": "Expire ao empurrar e inspire na descida.",
+     "errors": [
+      "Cotovelos abertos",
+      "Quadril caído",
+      "Punhos muito dobrados"
+     ],
+     "fixes": [
+      "Mantenha os cotovelos junto ao tronco",
+      "Contraia abdômen e glúteos",
+      "Afaste um pouco as mãos"
+     ],
+     "safety": "Pare se sentir dor no punho ou no cotovelo.",
+     "beginner": "Faça de joelhos ou com as mãos em um degrau.",
+     "progression": "Faça a descida lenta de 3 segundos e depois eleve os pés.",
+     "dose": "3 séries de 5 a 10 repetições.",
+     "prereq": "Pré-requisito: 10 flexões com mãos próximas. Assistência: joelhos no chão ou mãos em um degrau.",
+     "anim": "x2d-flexao-diamante"
+    },
+    {
+     "id": "push-13",
+     "name": "Flexão arqueiro completa (Archer Push-Up)",
+     "level": "avançado",
+     "cue": "Mãos bem afastadas; desça sobre um braço enquanto o outro se estende ao lado.",
+     "next": "Aumente a amplitude e a pausa embaixo.",
+     "support": "Chão firme e antiderrapante.",
+     "caution": "Controle a descida para proteger o ombro do braço que dobra.",
+     "obj": "Treinar a força unilateral de empurrar com amplitude completa.",
+     "caps": [
+      "força unilateral",
+      "estabilidade do ombro",
+      "controle do tronco"
+     ],
+     "musc": "peitoral, tríceps, deltoide anterior e core",
+     "start": "Prancha alta com as mãos bem mais afastadas que os ombros.",
+     "steps": [
+      "Contraia abdômen e glúteos.",
+      "Desça levando o peso para um braço, que dobra.",
+      "Mantenha o outro braço estendido, apenas apoiando.",
+      "Empurre o chão e volte ao centro.",
+      "Alterne o lado."
+     ],
+     "breath": "Expire ao empurrar e inspire na descida.",
+     "errors": [
+      "Girar o quadril",
+      "Braço de apoio dobrando",
+      "Descer rápido"
+     ],
+     "fixes": [
+      "Mantenha o quadril paralelo ao chão",
+      "Deixe o braço de apoio estendido",
+      "Desça em 3 segundos"
+     ],
+     "safety": "Aqueça os ombros e pare se sentir dor.",
+     "beginner": "Faça a versão de amplitude curta (já no catálogo).",
+     "progression": "Aumente a amplitude e faça pausa embaixo.",
+     "dose": "3 séries de 3 a 6 repetições por lado.",
+     "prereq": "Pré-requisito: flexão arqueiro de amplitude curta (já no catálogo) e 10 flexões tradicionais. Assistência: reduza a amplitude lateral.",
+     "anim": "x2d-flexao-arqueiro"
+    },
+    {
+     "id": "push-14",
+     "name": "Flexão pseudo-planche (Pseudo Planche Push-Up)",
+     "level": "avançado",
+     "cue": "Mãos ao lado do quadril com os ombros à frente das mãos; desça com o corpo rígido.",
+     "next": "Aumente a inclinação à frente aos poucos.",
+     "support": "Chão firme e antiderrapante.",
+     "caution": "Alta carga em punhos, bíceps e ombros; aqueça os punhos antes.",
+     "obj": "Desenvolver força dos ombros e do core na inclinação à frente.",
+     "caps": [
+      "força de ombros",
+      "estabilidade do tronco",
+      "controle do corpo"
+     ],
+     "musc": "deltoide anterior, peitoral, tríceps, bíceps e core",
+     "start": "Prancha alta com as mãos ao lado do quadril, dedos para os lados ou para trás e ombros à frente das mãos.",
+     "steps": [
+      "Incline o corpo à frente, deixando os ombros à frente das mãos.",
+      "Contraia abdômen e glúteos.",
+      "Desça mantendo os cotovelos junto ao tronco.",
+      "Empurre o chão sem perder a inclinação.",
+      "Volte à posição inicial."
+     ],
+     "breath": "Expire ao empurrar e inspire na descida.",
+     "errors": [
+      "Perder a inclinação à frente",
+      "Quadril elevado",
+      "Punhos sem aquecimento"
+     ],
+     "fixes": [
+      "Mantenha os ombros à frente das mãos",
+      "Contraia glúteos e abdômen",
+      "Faça círculos de punho antes"
+     ],
+     "safety": "Pare se sentir dor nos punhos ou na frente do ombro.",
+     "beginner": "Reduza a inclinação e mantenha as mãos mais à frente.",
+     "progression": "Aumente a inclinação e leve as mãos ainda mais para trás.",
+     "dose": "3 séries de 3 a 6 repetições.",
+     "prereq": "Pré-requisito: flexão com inclinação à frente (já no catálogo) e prancha com ombros à frente das mãos por 30 s. Assistência: menor inclinação.",
+     "anim": "x2d-flexao-pseudo-planche"
+    },
+    {
+     "id": "push-15",
+     "name": "Flexão declinada (Decline Push-Up)",
+     "level": "avançado",
+     "cue": "Pés elevados em um apoio firme; faça a flexão com o corpo em linha reta.",
+     "next": "Aumente a altura do apoio aos poucos.",
+     "support": "Banco ou degrau firme de 30 a 50 cm.",
+     "caution": "Use um apoio estável que não escorregue.",
+     "obj": "Aumentar a carga na parte superior do peito e nos ombros.",
+     "caps": [
+      "força de empurrar",
+      "estabilidade do tronco",
+      "resistência muscular"
+     ],
+     "musc": "parte superior do peitoral, deltoide anterior, tríceps e core",
+     "start": "Prancha alta com os pés apoiados em um banco ou degrau firme de 30 a 50 cm.",
+     "steps": [
+      "Contraia abdômen e glúteos.",
+      "Desça com o corpo em linha reta.",
+      "Aproxime o peito do chão com os cotovelos a 45°.",
+      "Empurre o chão até estender os braços.",
+      "Mantenha o pescoço alinhado."
+     ],
+     "breath": "Expire ao empurrar e inspire na descida.",
+     "errors": [
+      "Quadril caído",
+      "Cotovelos abertos",
+      "Apoio instável"
+     ],
+     "fixes": [
+      "Contraia abdômen e glúteos",
+      "Aproxime os cotovelos do tronco",
+      "Use um apoio firme"
+     ],
+     "safety": "Garanta que o apoio dos pés não escorregue.",
+     "beginner": "Reduza a altura do apoio ou faça a flexão tradicional.",
+     "progression": "Aumente a altura do apoio e a descida lenta.",
+     "dose": "3 séries de 6 a 12 repetições.",
+     "prereq": "Pré-requisito: 10 flexões tradicionais. Assistência: apoio mais baixo.",
+     "anim": "x2d-flexao-declinada"
+    }
+   ]
+  },
+  {
+   "id": "pull",
+   "label": "Puxar",
+   "items": [
+    {
+     "id": "pull-01",
+     "variants": {
+      "no_equipment": {
+       "name": "Remada em pé auto-resistida",
+       "level": "iniciante",
+       "cue": "Estenda um braço à frente; a outra mão segura o antebraço e oferece resistência enquanto o cotovelo volta em direção às costelas. Alterne.",
+       "next": "Aumente a resistência da mão oposta e faça a volta mais lenta; não acelere.",
+       "support": "Nenhum; a mão oposta oferece resistência.",
+       "caution": "Ativa costas e braço, mas não substitui a carga progressiva de uma remada apoiada.",
+       "obj": "Ensinar o padrão de remada usando a resistência da própria mão.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, romboides, bíceps e posteriores de ombro",
+       "start": "Em pé, um braço estendido à frente; a outra mão segura o antebraço e oferece resistência.",
+       "steps": [
+        "Puxe o braço estendido em direção ao corpo, contra a resistência.",
+        "Aproxime o cotovelo do tronco.",
+        "Junte levemente as escápulas.",
+        "Retorne com controle."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Elevar os ombros",
+        "Inclinar o tronco"
+       ],
+       "fixes": [
+        "Afaste os ombros das orelhas",
+        "Mantenha o tronco alto"
+       ],
+       "safety": "Ativa costas e braço, mas não substitui a carga progressiva de uma remada apoiada.",
+       "beginner": "Reduza a amplitude, o número de repetições e o tempo, e descanse mais entre as séries.",
+       "progression": "Aumente a resistência da mão oposta e faça a volta mais lenta; não acelere.",
+       "dose": "2 a 3 séries de 8 a 12 repetições por lado."
+      },
+      "bar_support": {
+       "name": "Remada inclinada alta",
+       "level": "iniciante",
+       "cue": "Segure uma barra baixa ou apoio fixo, incline o corpo e puxe o peito na direção das mãos. Quanto mais vertical o corpo, mais leve.",
+       "next": "Afaste os pés do apoio e incline mais o corpo, mantendo o tronco alinhado.",
+       "support": "Barra baixa ou apoio fixo e testado para carga corporal; não usar mesa, cadeira ou porta improvisada.",
+       "caution": "",
+       "obj": "Aprender a remada com o peso do corpo em uma barra baixa.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, romboides, bíceps e posteriores de ombro",
+       "start": "Segure uma barra baixa ou apoio fixo; incline o corpo com braços estendidos.",
+       "steps": [
+        "Incline o corpo e mantenha-o em linha reta.",
+        "Puxe o peito em direção à barra.",
+        "Junte as escápulas.",
+        "Retorne devagar."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Quadril caído",
+        "Cotovelos muito abertos"
+       ],
+       "fixes": [
+        "Contraia abdômen e glúteos",
+        "Mantenha os cotovelos a cerca de 45°"
+       ],
+       "safety": "Faça com controle e pare se sentir dor.",
+       "beginner": "Reduza a amplitude, o número de repetições e o tempo, e descanse mais entre as séries.",
+       "progression": "Afaste os pés do apoio e incline mais o corpo, mantendo o tronco alinhado.",
+       "dose": "2 a 3 séries de 6 a 12 repetições."
+      }
+     }
+    },
+    {
+     "id": "pull-02",
+     "variants": {
+      "no_equipment": {
+       "name": "Remada sentada auto-resistida",
+       "level": "iniciante",
+       "cue": "Sente-se com postura alta; estenda um braço e use a outra mão no antebraço para resistir enquanto traz o cotovelo para trás. Alterne.",
+       "next": "Aumente a pressão contrária e segure 1–2 segundos junto às costelas.",
+       "support": "Nenhum; chão e mão oposta.",
+       "caution": "A resistência é criada pelo próprio corpo; não equivale a uma remada com barra.",
+       "obj": "Treinar a remada com postura alta e controle do tronco.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, romboides, bíceps e posteriores de ombro",
+       "start": "Sentado com postura alta; um braço estendido e a outra mão resistindo no antebraço.",
+       "steps": [
+        "Puxe o cotovelo para trás contra a resistência.",
+        "Junte as escápulas.",
+        "Mantenha o tronco alto.",
+        "Retorne devagar."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Curvar as costas",
+        "Usar a outra mão com força demais"
+       ],
+       "fixes": [
+        "Sente-se alto e mantenha o peito aberto",
+        "Use resistência moderada"
+       ],
+       "safety": "A resistência é criada pelo próprio corpo; não equivale a uma remada com barra.",
+       "beginner": "Se estiver difícil, volte para “Remada em pé auto-resistida” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Aumente a pressão contrária e segure 1–2 segundos junto às costelas.",
+       "dose": "2 a 3 séries de 8 a 12 repetições por lado."
+      },
+      "bar_support": {
+       "name": "Remada invertida com joelhos flexionados",
+       "level": "iniciante–base",
+       "cue": "Sob uma barra baixa fixa, segure com as mãos e mantenha os joelhos dobrados. Puxe o peito em direção à barra sem elevar o quadril primeiro.",
+       "next": "Afaste os pés e estenda gradualmente as pernas para aumentar a alavanca.",
+       "support": "Barra baixa firmemente instalada, com espaço livre abaixo.",
+       "caution": "",
+       "obj": "Treinar a remada invertida com carga reduzida.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, romboides, bíceps e posteriores de ombro",
+       "start": "Sob uma barra baixa fixa, mãos na barra e joelhos dobrados.",
+       "steps": [
+        "Mantenha o corpo alinhado dos ombros aos joelhos.",
+        "Puxe o peito em direção à barra.",
+        "Junte as escápulas.",
+        "Desça com controle."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Quadril caído",
+        "Puxar com o pescoço"
+       ],
+       "fixes": [
+        "Contraia o abdômen",
+        "Olhe para frente e mantenha o pescoço longo"
+       ],
+       "safety": "Faça com controle e pare se sentir dor.",
+       "beginner": "Se estiver difícil, volte para “Remada inclinada alta” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Afaste os pés e estenda gradualmente as pernas para aumentar a alavanca.",
+       "dose": "3 séries de 5 a 10 repetições."
+      }
+     }
+    },
+    {
+     "id": "pull-03",
+     "variants": {
+      "no_equipment": {
+       "name": "Remada unilateral auto-resistida",
+       "level": "iniciante",
+       "cue": "Com um braço estendido, a outra mão resiste no punho enquanto você puxa o cotovelo para o lado do tronco. Faça os dois lados.",
+       "next": "Use resistência constante e uma pausa curta no final; mantenha o tronco quieto.",
+       "support": "Nenhum; mão oposta.",
+       "caution": "É uma variação auto-resistida, não uma puxada com carga externa.",
+       "obj": "Fortalecer cada lado das costas de forma independente.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, romboides, bíceps e posteriores de ombro",
+       "start": "Um braço estendido; a outra mão resiste no punho.",
+       "steps": [
+        "Puxe o braço contra a resistência.",
+        "Leve o cotovelo para trás.",
+        "Mantenha o ombro baixo.",
+        "Retorne com controle."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Girar o tronco",
+        "Elevar o ombro"
+       ],
+       "fixes": [
+        "Mantenha o tronco parado",
+        "Abaixe o ombro antes de puxar"
+       ],
+       "safety": "É uma variação auto-resistida, não uma puxada com carga externa.",
+       "beginner": "Se estiver difícil, volte para “Remada sentada auto-resistida” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Use resistência constante e uma pausa curta no final; mantenha o tronco quieto.",
+       "dose": "2 a 3 séries de 8 a 12 repetições por lado."
+      },
+      "bar_support": {
+       "name": "Remada invertida com pernas estendidas",
+       "level": "intermediário",
+       "cue": "Sob uma barra baixa firme, mantenha o corpo reto e os calcanhares no chão; puxe o peito até a barra sem arquear a lombar.",
+       "next": "Aumente a pausa no topo antes de elevar os pés — só se houver apoio próprio e estável para isso.",
+       "support": "Barra baixa firme. Elevar os pés requer apoio adicional estável; não improvisar.",
+       "caution": "",
+       "obj": "Aumentar a carga da remada invertida.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, romboides, bíceps e posteriores de ombro",
+       "start": "Sob uma barra baixa firme, corpo reto, calcanhares no chão.",
+       "steps": [
+        "Mantenha o corpo reto.",
+        "Puxe o peito em direção à barra.",
+        "Junte as escápulas.",
+        "Desça com controle."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Quadril caído",
+        "Perder o alinhamento"
+       ],
+       "fixes": [
+        "Contraia abdômen e glúteos",
+        "Reduza a carga flexionando os joelhos"
+       ],
+       "safety": "Faça com controle e pare se sentir dor.",
+       "beginner": "Se estiver difícil, volte para “Remada invertida com joelhos flexionados” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Aumente a pausa no topo antes de elevar os pés — só se houver apoio próprio e estável para isso.",
+       "dose": "3 séries de 4 a 8 repetições."
+      }
+     }
+    },
+    {
+     "id": "pull-04",
+     "variants": {
+      "no_equipment": {
+       "name": "Puxada unilateral auto-resistida",
+       "level": "iniciante",
+       "cue": "Leve um braço acima da cabeça; a outra mão pressiona o antebraço enquanto você traz o cotovelo em direção ao quadril. Alterne lados.",
+       "next": "Aumente a pressão da mão oposta e mantenha o ombro longe da orelha.",
+       "support": "Nenhum; mão oposta.",
+       "caution": "Sem ancoragem, a resistência é limitada e autorregulada.",
+       "obj": "Treinar o padrão de puxada vertical sem equipamento.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, bíceps, romboides e trapézio inferior",
+       "start": "Um braço acima da cabeça; a outra mão pressiona o antebraço.",
+       "steps": [
+        "Puxe o braço de cima para baixo contra a resistência.",
+        "Aproxime o cotovelo da costela.",
+        "Mantenha o peito aberto.",
+        "Retorne devagar."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Arquear a lombar",
+        "Elevar o ombro"
+       ],
+       "fixes": [
+        "Contraia o abdômen",
+        "Abaixe o ombro antes de puxar"
+       ],
+       "safety": "Sem ancoragem, a resistência é limitada e autorregulada.",
+       "beginner": "Se estiver difícil, volte para “Remada unilateral auto-resistida” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Aumente a pressão da mão oposta e mantenha o ombro longe da orelha.",
+       "dose": "2 a 3 séries de 8 a 12 repetições por lado."
+      },
+      "bar_support": {
+       "name": "Remada invertida com pausa",
+       "level": "intermediário",
+       "cue": "Na remada invertida, pause 1–2 segundos quando o peito se aproxima da barra; mantenha o corpo alinhado.",
+       "next": "Aumente a pausa até 3 segundos antes de mudar a alavanca.",
+       "support": "Barra baixa fixa e resistente.",
+       "caution": "",
+       "obj": "Aumentar o tempo sob tensão na remada invertida.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, romboides, bíceps e posteriores de ombro",
+       "start": "Na posição de remada invertida, corpo reto.",
+       "steps": [
+        "Puxe o peito em direção à barra.",
+        "Pause 1 a 2 segundos.",
+        "Desça com controle.",
+        "Mantenha o corpo alinhado."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Perder o alinhamento na pausa",
+        "Subir com impulso"
+       ],
+       "fixes": [
+        "Contraia o abdômen durante a pausa",
+        "Reduza a velocidade"
+       ],
+       "safety": "Faça com controle e pare se sentir dor.",
+       "beginner": "Se estiver difícil, volte para “Remada invertida com pernas estendidas” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Aumente a pausa até 3 segundos antes de mudar a alavanca.",
+       "dose": "3 séries de 4 a 8 repetições."
+      }
+     }
+    },
+    {
+     "id": "pull-05",
+     "variants": {
+      "no_equipment": {
+       "name": "Remada isométrica auto-resistida",
+       "level": "iniciante",
+       "cue": "Dobre um cotovelo junto ao corpo; a outra mão segura o punho e tenta puxá-lo para a frente enquanto o braço trabalha para trás. Segure 10–20 segundos por lado.",
+       "next": "Aumente o tempo até 20–30 segundos, sem prender a respiração.",
+       "support": "Nenhum; mão oposta.",
+       "caution": "Não prender a respiração durante o esforço.",
+       "obj": "Aumentar a resistência isométrica das costas e a consciência da escápula.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, romboides, bíceps e posteriores de ombro",
+       "start": "Cotovelo dobrado junto ao corpo; a outra mão segura o punho e tenta empurrar para frente.",
+       "steps": [
+        "Puxe o cotovelo para trás e resista.",
+        "Mantenha a posição por alguns segundos.",
+        "Mantenha os ombros baixos.",
+        "Solte devagar."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Prender a respiração",
+        "Elevar o ombro"
+       ],
+       "fixes": [
+        "Respire de forma regular",
+        "Mantenha o ombro baixo"
+       ],
+       "safety": "Não prender a respiração durante o esforço.",
+       "beginner": "Se estiver difícil, volte para “Puxada unilateral auto-resistida” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Aumente o tempo até 20–30 segundos, sem prender a respiração.",
+       "dose": "3 a 4 séries de 15 a 30 segundos por lado."
+      },
+      "bar_support": {
+       "name": "Remada invertida com descida lenta",
+       "level": "intermediário",
+       "cue": "Puxe o peito até a barra e retorne em 3 segundos, mantendo ombros e quadril alinhados.",
+       "next": "Quando controlar a descida, aumente a amplitude ou use uma alavanca mais difícil.",
+       "support": "Barra baixa fixa e resistente.",
+       "caution": "",
+       "obj": "Fortalecer a fase de descida da remada.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, romboides, bíceps e posteriores de ombro",
+       "start": "Na posição de remada invertida.",
+       "steps": [
+        "Puxe o peito até a barra.",
+        "Desça em 3 segundos.",
+        "Mantenha ombros e quadril alinhados.",
+        "Repita."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Descer rápido",
+        "Perder o alinhamento"
+       ],
+       "fixes": [
+        "Conte os 3 segundos",
+        "Reduza a quantidade de repetições"
+       ],
+       "safety": "Faça com controle e pare se sentir dor.",
+       "beginner": "Se estiver difícil, volte para “Remada invertida com pausa” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Quando controlar a descida, aumente a amplitude ou use uma alavanca mais difícil.",
+       "dose": "3 séries de 4 a 8 repetições."
+      }
+     }
+    },
+    {
+     "id": "pull-06",
+     "variants": {
+      "no_equipment": {
+       "name": "Puxada diagonal auto-resistida",
+       "level": "iniciante",
+       "cue": "Comece com uma mão à frente e acima do ombro; a mão oposta resiste enquanto o cotovelo desce em diagonal até perto das costelas. Faça os dois lados.",
+       "next": "Controle a ida e a volta e aumente a resistência gradualmente.",
+       "support": "Nenhum; mão oposta.",
+       "caution": "É prática de controle e auto-resistência, não uma puxada carregada.",
+       "obj": "Treinar uma puxada diagonal e a estabilidade do tronco.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, romboides, bíceps e core",
+       "start": "Uma mão à frente e acima do ombro; a mão oposta resiste.",
+       "steps": [
+        "Puxe a mão em diagonal em direção ao quadril oposto.",
+        "Mantenha o tronco estável.",
+        "Aproxime o cotovelo do corpo.",
+        "Retorne com controle."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Girar o corpo",
+        "Curvar a coluna"
+       ],
+       "fixes": [
+        "Mantenha o quadril e os ombros paralelos",
+        "Mantenha o tronco alto"
+       ],
+       "safety": "É prática de controle e auto-resistência, não uma puxada carregada.",
+       "beginner": "Se estiver difícil, volte para “Remada isométrica auto-resistida” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Controle a ida e a volta e aumente a resistência gradualmente.",
+       "dose": "2 a 3 séries de 8 a 10 repetições por lado."
+      },
+      "bar_support": {
+       "name": "Suspensão passiva",
+       "level": "iniciante–base",
+       "cue": "Segure uma barra fixa com os pés fora do chão por um intervalo curto, sem balançar; desça com controle.",
+       "next": "Aumente o tempo em pequenos passos antes de passar à suspensão ativa.",
+       "support": "Barra fixa instalada e testada para carga corporal. Não saltar para alcançar.",
+       "caution": "Interrompa se houver dor no ombro, dormência ou perda de pegada.",
+       "obj": "Criar adaptação das mãos e dos ombros à suspensão.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "antebraços, dorsais e ombros",
+       "start": "Segure uma barra fixa com os pés fora do chão, por um intervalo curto.",
+       "steps": [
+        "Segure a barra com firmeza.",
+        "Mantenha os braços estendidos.",
+        "Respire de forma regular.",
+        "Desça com controle."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Soltar a barra de repente",
+        "Ombros muito tensos"
+       ],
+       "fixes": [
+        "Apoie os pés e desça com cuidado",
+        "Tente soltar os ombros"
+       ],
+       "safety": "Interrompa se houver dor no ombro, dormência ou perda de pegada.",
+       "beginner": "Se estiver difícil, volte para “Remada invertida com descida lenta” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Aumente o tempo em pequenos passos antes de passar à suspensão ativa.",
+       "dose": "3 a 5 séries de 10 a 20 segundos."
+      }
+     }
+    },
+    {
+     "id": "pull-07",
+     "variants": {
+      "no_equipment": {
+       "name": "Elevação em W deitado",
+       "level": "iniciante",
+       "cue": "De bruços, testa voltada para o chão; forme um W com os braços e eleve as mãos poucos centímetros, aproximando suavemente as escápulas.",
+       "next": "Aumente as repetições mantendo o pescoço relaxado; depois combine com Y e T.",
+       "support": "Chão.",
+       "caution": "Não force a extensão lombar nem levante a cabeça.",
+       "obj": "Fortalecer os músculos posteriores do ombro e a postura.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "trapézio médio e inferior, romboides e posteriores do ombro",
+       "start": "De bruços, testa voltada para o chão, braços em W.",
+       "steps": [
+        "Forme um W com os braços.",
+        "Eleve as mãos de forma curta e controlada.",
+        "Junte as escápulas.",
+        "Retorne devagar."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Elevar a cabeça",
+        "Arquear a lombar"
+       ],
+       "fixes": [
+        "Mantenha o pescoço alinhado",
+        "Contraia o abdômen e o glúteo"
+       ],
+       "safety": "Não force a extensão lombar nem levante a cabeça.",
+       "beginner": "Se estiver difícil, volte para “Puxada diagonal auto-resistida” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Aumente as repetições mantendo o pescoço relaxado; depois combine com Y e T.",
+       "dose": "2 a 3 séries de 8 a 12 repetições."
+      },
+      "bar_support": {
+       "name": "Suspensão ativa",
+       "level": "iniciante–base",
+       "cue": "Na barra fixa, sem dobrar os cotovelos, afaste os ombros das orelhas e sustente o corpo firme por alguns segundos.",
+       "next": "Aumente o tempo gradualmente; depois pratique pequenas retrações escapulares.",
+       "support": "Barra fixa instalada e testada para carga corporal.",
+       "caution": "Não balance; pare se sentir dor ou dormência.",
+       "obj": "Treinar o controle da escápula na barra.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, trapézio inferior e antebraços",
+       "start": "Pendurado na barra com os braços estendidos.",
+       "steps": [
+        "Afaste os ombros das orelhas, sem dobrar os cotovelos.",
+        "Mantenha a posição por alguns segundos.",
+        "Relaxe e repita.",
+        "Desça com controle."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Dobrar os cotovelos",
+        "Balançar"
+       ],
+       "fixes": [
+        "Mantenha os braços estendidos",
+        "Contraia o abdômen"
+       ],
+       "safety": "Não balance; pare se sentir dor ou dormência.",
+       "beginner": "Se estiver difícil, volte para “Suspensão passiva” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Aumente o tempo gradualmente; depois pratique pequenas retrações escapulares.",
+       "dose": "3 a 5 séries de 10 a 20 segundos."
+      }
+     }
+    },
+    {
+     "id": "pull-08",
+     "variants": {
+      "no_equipment": {
+       "name": "Elevação em Y deitado",
+       "level": "iniciante",
+       "cue": "De bruços, braços em Y e polegares apontando para cima; eleve as mãos poucos centímetros sem encolher os ombros.",
+       "next": "Progrida para sequências curtas Y–T–W, com movimento pequeno e controlado.",
+       "support": "Chão.",
+       "caution": "Mantenha o pescoço neutro e não force a lombar.",
+       "obj": "Trabalhar o trapézio inferior e a elevação do braço sem sobrecarregar o ombro.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "trapézio inferior, deltoide posterior e romboides",
+       "start": "De bruços, braços em Y e polegares para cima.",
+       "steps": [
+        "Eleve as mãos de forma curta.",
+        "Mantenha os ombros longe das orelhas.",
+        "Pause por 1 segundo.",
+        "Retorne devagar."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Elevar o pescoço",
+        "Usar impulso"
+       ],
+       "fixes": [
+        "Mantenha o pescoço longo",
+        "Faça o movimento lento"
+       ],
+       "safety": "Mantenha o pescoço neutro e não force a lombar.",
+       "beginner": "Se estiver difícil, volte para “Elevação em W deitado” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Progrida para sequências curtas Y–T–W, com movimento pequeno e controlado.",
+       "dose": "2 a 3 séries de 8 a 12 repetições."
+      },
+      "bar_support": {
+       "name": "Retração escapular na barra",
+       "level": "intermediário",
+       "cue": "Pendurado com braços estendidos, faça uma pequena subida e descida do corpo movendo as escápulas; cotovelos continuam retos.",
+       "next": "Amplie um pouco o movimento sem balançar; depois avance para negativas de barra.",
+       "support": "Barra fixa instalada e testada para carga corporal.",
+       "caution": "Só faça se conseguir entrar e sair da suspensão com segurança.",
+       "obj": "Treinar a retração e a elevação da escápula na barra.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "trapézio, dorsais e romboides",
+       "start": "Pendurado com os braços estendidos.",
+       "steps": [
+        "Faça uma pequena subida e descida do peito.",
+        "Mantenha os braços estendidos.",
+        "Pause no topo.",
+        "Desça com controle."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Dobrar os cotovelos",
+        "Balançar o corpo"
+       ],
+       "fixes": [
+        "Mantenha os braços retos",
+        "Contraia o abdômen"
+       ],
+       "safety": "Só faça se conseguir entrar e sair da suspensão com segurança.",
+       "beginner": "Se estiver difícil, volte para “Suspensão ativa” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Amplie um pouco o movimento sem balançar; depois avance para negativas de barra.",
+       "dose": "3 séries de 5 a 8 repetições."
+      }
+     }
+    },
+    {
+     "id": "pull-09",
+     "variants": {
+      "no_equipment": {
+       "name": "Elevação em T deitado",
+       "level": "iniciante",
+       "cue": "De bruços, braços abertos em T e polegares para cima; eleve as mãos poucos centímetros e volte devagar.",
+       "next": "Aumente o controle e depois alterne com elevações em W.",
+       "support": "Chão.",
+       "caution": "Mantenha a testa apoiada e a lombar relaxada.",
+       "obj": "Fortalecer a parte média das costas e a abertura do peito.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "trapézio médio, romboides e deltoide posterior",
+       "start": "De bruços, braços abertos em T e polegares para cima.",
+       "steps": [
+        "Eleve as mãos de forma curta.",
+        "Junte as escápulas.",
+        "Pause por 1 segundo.",
+        "Retorne devagar."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Levantar demais o tronco",
+        "Prender a respiração"
+       ],
+       "fixes": [
+        "Mantenha o tronco no chão",
+        "Respire de forma regular"
+       ],
+       "safety": "Mantenha a testa apoiada e a lombar relaxada.",
+       "beginner": "Se estiver difícil, volte para “Elevação em Y deitado” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Aumente o controle e depois alterne com elevações em W.",
+       "dose": "2 a 3 séries de 8 a 12 repetições."
+      },
+      "bar_support": {
+       "name": "Barra negativa",
+       "level": "avançado",
+       "cue": "Comece no topo da barra apenas usando uma plataforma estável ou entrada segura com os pés; desça devagar até estender os braços.",
+       "next": "Aumente o tempo da descida antes de tentar uma barra completa.",
+       "support": "Barra fixa e acesso seguro ao topo; plataforma firme é necessária quando não há entrada segura. Se não houver, omita.",
+       "caution": "Não pule para alcançar a barra nem use apoio instável.",
+       "obj": "Construir força para a barra fixa pela fase de descida.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, bíceps, antebraços e core",
+       "start": "No topo da barra, usando plataforma estável.",
+       "steps": [
+        "Comece no topo da barra.",
+        "Desça devagar, em 3 a 5 segundos.",
+        "Mantenha o corpo alinhado.",
+        "Volte ao topo com a plataforma."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Descer rápido",
+        "Balançar"
+       ],
+       "fixes": [
+        "Conte os segundos",
+        "Mantenha as pernas juntas"
+       ],
+       "safety": "Não pule para alcançar a barra nem use apoio instável.",
+       "beginner": "Se estiver difícil, volte para “Retração escapular na barra” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Aumente o tempo da descida antes de tentar uma barra completa.",
+       "dose": "3 a 5 séries de 2 a 4 repetições."
+      }
+     }
+    },
+    {
+     "id": "pull-10",
+     "variants": {
+      "no_equipment": {
+       "name": "Anjo reverso deitado",
+       "level": "iniciante",
+       "cue": "De bruços, braços ao lado do corpo; deslize-os em arco controlado em direção à cabeça e volte, sem elevar muito as mãos.",
+       "next": "Amplie o arco somente se mantiver ombros relaxados e pescoço neutro.",
+       "support": "Chão.",
+       "caution": "É ativação escapular de baixa carga, não substituto de uma barra ou remada.",
+       "obj": "Treinar o controle da escápula e da extensão do tronco.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "trapézio, romboides, deltoide posterior e eretores da coluna",
+       "start": "De bruços, braços ao lado do corpo.",
+       "steps": [
+        "Deslize os braços em arco, de forma controlada.",
+        "Mantenha o pescoço alinhado.",
+        "Eleve levemente o peito.",
+        "Retorne devagar."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Elevar muito o tronco",
+        "Perder o controle"
+       ],
+       "fixes": [
+        "Faça uma elevação curta",
+        "Faça lento e com pausa"
+       ],
+       "safety": "É ativação escapular de baixa carga, não substituto de uma barra ou remada.",
+       "beginner": "Se estiver difícil, volte para “Elevação em T deitado” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Amplie o arco somente se mantiver ombros relaxados e pescoço neutro.",
+       "dose": "2 a 3 séries de 6 a 10 repetições."
+      },
+      "bar_support": {
+       "name": "Barra fixa",
+       "level": "avançado",
+       "cue": "Partindo de uma suspensão controlada, puxe o peito para a barra sem chutar ou balançar e desça até estender os braços com controle.",
+       "next": "Consolide repetições limpas; depois use uma pausa curta no topo.",
+       "support": "Barra fixa instalada e testada para carga corporal.",
+       "caution": "Só inclua se a pessoa já consegue fazer uma repetição sem dor e sem impulso.",
+       "obj": "Desenvolver a força de puxada vertical com o peso do corpo.",
+       "caps": [
+        "força de puxar",
+        "postura",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, bíceps, antebraços e core",
+       "start": "Pendurado na barra, com suspensão controlada.",
+       "steps": [
+        "Contraia as escápulas.",
+        "Puxe o peito em direção à barra, sem balançar.",
+        "Pause no topo.",
+        "Desça com controle."
+       ],
+       "breath": "Expire ao puxar e inspire ao retornar, sem prender o ar.",
+       "errors": [
+        "Usar impulso",
+        "Descer rápido"
+       ],
+       "fixes": [
+        "Pare o balanço antes de iniciar",
+        "Desça devagar"
+       ],
+       "safety": "Só inclua se a pessoa já consegue fazer uma repetição sem dor e sem impulso.",
+       "beginner": "Se estiver difícil, volte para “Barra negativa” ou reduza a amplitude, as repetições e o tempo.",
+       "progression": "Consolide repetições limpas; depois use uma pausa curta no topo.",
+       "dose": "3 a 5 séries de 1 a 5 repetições."
+      }
+     }
+    },
+    {
+     "id": "pull-11",
+     "variants": {
+      "bar_support": {
+       "name": "Barra fixa com um braço assistida (Assisted One-Arm Pull-Up)",
+       "level": "avançado",
+       "cue": "Segure a barra com uma mão e apoie a outra no pulso; puxe usando mais a mão principal.",
+       "next": "Reduza a ajuda da mão de apoio aos poucos.",
+       "support": "Barra fixa instalada com segurança.",
+       "caution": "Muito exigente para cotovelo e ombro; use apenas estrutura fixa e segura.",
+       "obj": "Desenvolver força unilateral de puxada vertical.",
+       "caps": [
+        "força unilateral",
+        "força de puxar",
+        "estabilidade da escápula"
+       ],
+       "musc": "dorsais, bíceps, braquial, antebraços e core",
+       "start": "Pendurado na barra com uma mão e a outra segurando o pulso (ou uma toalha) acima.",
+       "steps": [
+        "Contraia as escápulas e o abdômen.",
+        "Puxe o corpo usando mais a mão principal.",
+        "Use a mão de apoio só para ajudar.",
+        "Leve o queixo acima da barra.",
+        "Desça devagar e troque de lado."
+       ],
+       "breath": "Expire ao puxar e inspire ao descer.",
+       "errors": [
+        "Usar impulso",
+        "Apoiar demais com a outra mão",
+        "Descer rápido"
+       ],
+       "fixes": [
+        "Pare o balanço antes de iniciar",
+        "Reduza a ajuda aos poucos",
+        "Desça em 3 segundos"
+       ],
+       "safety": "Use uma barra fixa instalada de forma segura; não use móveis ou portas.",
+       "beginner": "Faça barras fixas completas e negativas com as duas mãos.",
+       "progression": "Reduza a ajuda da mão de apoio.",
+       "dose": "3 a 5 séries de 1 a 3 repetições por lado.",
+       "prereq": "Pré-requisito: 8 a 10 barras fixas e barra negativa. Assistência obrigatória: a mão secundária segura o pulso ou uma toalha.",
+       "anim": "x2d-barra-um-braco-assistida"
+      }
+     }
+    },
+    {
+     "id": "pull-12",
+     "variants": {
+      "bar_support": {
+       "name": "Archer Pull-Up (barra arqueiro)",
+       "level": "avançado",
+       "cue": "Puxe em direção a uma das mãos enquanto o outro braço fica estendido, alternando os lados.",
+       "next": "Aumente a amplitude lateral aos poucos.",
+       "support": "Barra fixa instalada com segurança.",
+       "caution": "Controle o ombro do braço estendido.",
+       "obj": "Treinar a força de puxada unilateral com apoio do outro braço.",
+       "caps": [
+        "força unilateral",
+        "força de puxar",
+        "estabilidade do ombro"
+       ],
+       "musc": "dorsais, bíceps, braquial, antebraços e core",
+       "start": "Pendurado na barra com as mãos bem afastadas.",
+       "steps": [
+        "Contraia as escápulas.",
+        "Puxe o corpo em direção a uma mão.",
+        "Mantenha o outro braço estendido.",
+        "Volte ao centro com controle.",
+        "Alterne o lado."
+       ],
+       "breath": "Expire ao puxar e inspire ao descer.",
+       "errors": [
+        "Balançar",
+        "Dobrar o braço de apoio",
+        "Descer rápido"
+       ],
+       "fixes": [
+        "Pare o balanço antes de iniciar",
+        "Mantenha o braço de apoio estendido",
+        "Desça em 3 segundos"
+       ],
+       "safety": "Use uma barra fixa segura.",
+       "beginner": "Faça barras fixas de pegada aberta e reduza a amplitude lateral.",
+       "progression": "Aumente a amplitude e a pausa no alto.",
+       "dose": "3 séries de 2 a 5 repetições por lado.",
+       "prereq": "Pré-requisito: 8 barras fixas completas. Assistência: reduza a amplitude lateral.",
+       "anim": "x2d-archer-pullup"
+      }
+     }
+    },
+    {
+     "id": "pull-13",
+     "variants": {
+      "bar_support": {
+       "name": "Barra fixa pegada aberta (Wide-Grip Pull-Up)",
+       "level": "avançado",
+       "cue": "Mãos mais afastadas que os ombros; puxe o peito em direção à barra.",
+       "next": "Aumente a pausa no alto e a descida lenta.",
+       "support": "Barra fixa instalada com segurança.",
+       "caution": "A pegada aberta exige mais dos ombros; pare se sentir dor.",
+       "obj": "Aumentar a demanda dos dorsais e do controle da escápula.",
+       "caps": [
+        "força de puxar",
+        "estabilidade da escápula",
+        "resistência muscular"
+       ],
+       "musc": "dorsais, romboides, bíceps, antebraços e core",
+       "start": "Pendurado na barra com as mãos mais afastadas que os ombros e as palmas voltadas para frente.",
+       "steps": [
+        "Contraia as escápulas.",
+        "Puxe o peito em direção à barra.",
+        "Leve o queixo acima da barra.",
+        "Pause por 1 segundo.",
+        "Desça com controle."
+       ],
+       "breath": "Expire ao puxar e inspire ao descer.",
+       "errors": [
+        "Usar impulso",
+        "Puxar só com os braços",
+        "Descer rápido"
+       ],
+       "fixes": [
+        "Pare o balanço antes de iniciar",
+        "Leve os cotovelos para baixo e para trás",
+        "Desça em 3 segundos"
+       ],
+       "safety": "Use uma barra fixa segura.",
+       "beginner": "Faça barras fixas com pegada na largura dos ombros ou barra negativa.",
+       "progression": "Aumente a pausa e a descida lenta.",
+       "dose": "3 a 5 séries de 3 a 8 repetições.",
+       "prereq": "Pré-requisito: 8 barras fixas (já no catálogo). Assistência: pegada na largura dos ombros ou barra negativa.",
+       "anim": "x2d-barra-pegada-aberta"
+      }
+     }
+    },
+    {
+     "id": "pull-14",
+     "variants": {
+      "bar_support": {
+       "name": "Chin-Up (barra com pegada supinada)",
+       "level": "avançado",
+       "cue": "Palmas voltadas para você, mãos na largura dos ombros; puxe até o queixo passar da barra.",
+       "next": "Aumente a pausa e a descida lenta.",
+       "support": "Barra fixa instalada com segurança.",
+       "caution": "Exige bastante dos bíceps; evite se sentir dor no cotovelo.",
+       "obj": "Fortalecer dorsais e bíceps na puxada vertical.",
+       "caps": [
+        "força de puxar",
+        "resistência muscular",
+        "controle do corpo"
+       ],
+       "musc": "dorsais, bíceps, braquial, antebraços e core",
+       "start": "Pendurado na barra com as palmas voltadas para você e as mãos na largura dos ombros.",
+       "steps": [
+        "Contraia as escápulas.",
+        "Puxe o corpo até o queixo passar da barra.",
+        "Mantenha os cotovelos junto ao corpo.",
+        "Pause por 1 segundo.",
+        "Desça com controle."
+       ],
+       "breath": "Expire ao puxar e inspire ao descer.",
+       "errors": [
+        "Usar impulso",
+        "Descer rápido",
+        "Não estender o braço embaixo"
+       ],
+       "fixes": [
+        "Pare o balanço antes de iniciar",
+        "Desça em 3 segundos",
+        "Estenda os braços por completo"
+       ],
+       "safety": "Use uma barra fixa segura.",
+       "beginner": "Faça barras negativas ou use os pés em uma cadeira para ajudar.",
+       "progression": "Aumente a pausa e a descida lenta.",
+       "dose": "3 a 5 séries de 3 a 8 repetições.",
+       "prereq": "Pré-requisito: barra negativa e suspensão ativa (já no catálogo). Assistência: pés apoiados em uma cadeira ou negativas.",
+       "anim": "x2d-chin-up"
+      }
+     }
+    },
+    {
+     "id": "pull-15",
+     "variants": {
+      "bar_support": {
+       "name": "Barra australiana com pés elevados (Australian Pull-Up)",
+       "level": "avançado",
+       "cue": "Sob uma barra baixa com os pés em um banco; corpo em linha reta, puxe o peito até a barra.",
+       "next": "Aumente a altura dos pés e a pausa.",
+       "support": "Barra baixa fixa e banco firme.",
+       "caution": "A barra e o apoio dos pés devem estar firmes.",
+       "obj": "Aumentar a carga da remada invertida e o controle do tronco.",
+       "caps": [
+        "força de puxar",
+        "estabilidade do tronco",
+        "resistência muscular"
+       ],
+       "musc": "dorsais, romboides, bíceps, deltoide posterior e core",
+       "start": "Deitado sob uma barra baixa e firme, mãos na barra e calcanhares apoiados em um banco.",
+       "steps": [
+        "Mantenha o corpo em linha reta.",
+        "Contraia as escápulas.",
+        "Puxe o peito até a barra.",
+        "Pause por 1 segundo.",
+        "Desça com controle."
+       ],
+       "breath": "Expire ao puxar e inspire ao descer.",
+       "errors": [
+        "Quadril caído",
+        "Puxar só com os braços",
+        "Descer rápido"
+       ],
+       "fixes": [
+        "Contraia abdômen e glúteos",
+        "Leve os cotovelos para trás",
+        "Desça em 3 segundos"
+       ],
+       "safety": "Use uma barra baixa estável e um apoio firme para os pés.",
+       "beginner": "Reduza a altura dos pés ou faça com os pés no chão.",
+       "progression": "Aumente a altura dos pés e a pausa.",
+       "dose": "3 a 4 séries de 5 a 10 repetições.",
+       "prereq": "Pré-requisito: remada invertida com pernas estendidas (já no catálogo). Assistência: reduza a altura dos pés.",
+       "anim": "x2d-barra-australiana"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "legs",
+   "label": "Inferiores",
+   "items": [
+    {
+     "id": "legs-01",
+     "name": "Agachamento livre",
+     "level": "iniciante",
+     "cue": "Pés firmes; leve o quadril para trás e desça até uma amplitude confortável, mantendo os joelhos acompanhando os pés.",
+     "next": "Aumente a amplitude confortável antes de acrescentar tempo ou repetições.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Ensinar o padrão do agachamento com técnica estável.",
+     "caps": [
+      "força de pernas",
+      "resistência muscular",
+      "equilíbrio"
+     ],
+     "musc": "quadríceps, glúteos, isquiotibiais e core",
+     "start": "Em pé, pés na largura dos ombros, pontas levemente abertas.",
+     "steps": [
+      "Leve o quadril para trás e para baixo.",
+      "Desça até uma amplitude confortável.",
+      "Mantenha os joelhos alinhados com os pés.",
+      "Suba empurrando o chão."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Joelhos para dentro",
+      "Calcanhares saindo do chão"
+     ],
+     "fixes": [
+      "Empurre os joelhos para fora",
+      "Distribua o peso no pé todo"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Reduza a amplitude, o número de repetições e o tempo, e descanse mais entre as séries.",
+     "progression": "Aumente a amplitude confortável antes de acrescentar tempo ou repetições.",
+     "dose": "3 séries de 8 a 15 repetições."
+    },
+    {
+     "id": "legs-02",
+     "name": "Agachamento com descida lenta",
+     "level": "iniciante–base",
+     "cue": "Desça em 3 segundos, faça uma pausa curta e suba sem perder o equilíbrio.",
+     "next": "Quando dominar o tempo, passe ao agachamento dividido.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Aumentar o controle e a força do agachamento.",
+     "caps": [
+      "força de pernas",
+      "resistência muscular",
+      "equilíbrio"
+     ],
+     "musc": "quadríceps, glúteos, isquiotibiais e core",
+     "start": "Em pé, pés na largura dos ombros.",
+     "steps": [
+      "Desça em 3 segundos.",
+      "Faça uma pausa curta embaixo.",
+      "Suba sem perder o equilíbrio.",
+      "Mantenha o tronco firme."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Descer rápido",
+      "Tronco muito inclinado"
+     ],
+     "fixes": [
+      "Conte os 3 segundos",
+      "Mantenha o peito aberto"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Se estiver difícil, volte para “Agachamento livre” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Quando dominar o tempo, passe ao agachamento dividido.",
+     "dose": "3 séries de 6 a 10 repetições."
+    },
+    {
+     "id": "legs-03",
+     "name": "Agachamento dividido",
+     "level": "base",
+     "cue": "Em posição de passada, mantenha os dois pés no chão e desça verticalmente; faça os dois lados.",
+     "next": "Aumente a amplitude sem deixar o joelho da frente colapsar para dentro.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Treinar a força unilateral e o equilíbrio.",
+     "caps": [
+      "força de pernas",
+      "resistência muscular",
+      "equilíbrio"
+     ],
+     "musc": "quadríceps, glúteos, isquiotibiais e core",
+     "start": "Em posição de passada, dois pés no chão.",
+     "steps": [
+      "Desça na vertical.",
+      "Mantenha o tronco alto.",
+      "Empurre o chão e suba.",
+      "Troque de lado."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Joelho da frente para dentro",
+      "Tronco inclinado"
+     ],
+     "fixes": [
+      "Empurre o joelho para fora",
+      "Mantenha o peito alto"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Se estiver difícil, volte para “Agachamento com descida lenta” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente a amplitude sem deixar o joelho da frente colapsar para dentro.",
+     "dose": "3 séries de 6 a 10 repetições por lado."
+    },
+    {
+     "id": "legs-04",
+     "name": "Passada para trás",
+     "level": "base",
+     "cue": "Dê um passo para trás, flexione os joelhos dentro de uma amplitude confortável e volte empurrando o chão.",
+     "next": "Aumente primeiro o controle e a estabilidade; depois as repetições por lado.",
+     "support": "Chão.",
+     "caution": "Reduza a amplitude se perder equilíbrio ou sentir dor no joelho.",
+     "obj": "Treinar a força e o controle em movimento.",
+     "caps": [
+      "força de pernas",
+      "resistência muscular",
+      "equilíbrio"
+     ],
+     "musc": "quadríceps, glúteos, isquiotibiais e core",
+     "start": "Em pé, pés juntos.",
+     "steps": [
+      "Dê um passo para trás.",
+      "Flexione os dois joelhos em amplitude confortável.",
+      "Empurre o pé da frente e volte.",
+      "Troque de lado."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Passo muito curto",
+      "Perder o equilíbrio"
+     ],
+     "fixes": [
+      "Dê um passo mais longo",
+      "Olhe para a frente"
+     ],
+     "safety": "Reduza a amplitude se perder equilíbrio ou sentir dor no joelho.",
+     "beginner": "Se estiver difícil, volte para “Agachamento dividido” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente primeiro o controle e a estabilidade; depois as repetições por lado.",
+     "dose": "3 séries de 6 a 10 repetições por lado."
+    },
+    {
+     "id": "legs-05",
+     "name": "Passada lateral curta",
+     "level": "base",
+     "cue": "Afaste um pé para o lado, flexione o quadril e o joelho desse lado e mantenha a outra perna mais estendida; alterne.",
+     "next": "Aumente a distância lateral aos poucos, mantendo o pé apoiado.",
+     "support": "Chão.",
+     "caution": "Use amplitude curta no início; não force o joelho para dentro.",
+     "obj": "Trabalhar a força lateral do quadril e das pernas.",
+     "caps": [
+      "força de pernas",
+      "resistência muscular",
+      "equilíbrio"
+     ],
+     "musc": "glúteo médio, quadríceps, adutores e core",
+     "start": "Em pé, pés juntos.",
+     "steps": [
+      "Afaste um pé para o lado.",
+      "Flexione o quadril e o joelho desse lado.",
+      "Mantenha a outra perna estendida.",
+      "Volte à posição inicial."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Joelho para dentro",
+      "Tronco inclinado"
+     ],
+     "fixes": [
+      "Empurre o joelho para fora",
+      "Mantenha o peito aberto"
+     ],
+     "safety": "Use amplitude curta no início; não force o joelho para dentro.",
+     "beginner": "Se estiver difícil, volte para “Passada para trás” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente a distância lateral aos poucos, mantendo o pé apoiado.",
+     "dose": "3 séries de 6 a 10 repetições por lado."
+    },
+    {
+     "id": "legs-06",
+     "name": "Hinge unilateral",
+     "level": "intermediário",
+     "cue": "Em pé num pé, leve o quadril para trás e incline o tronco mantendo a coluna neutra; retorne e troque o lado.",
+     "next": "Aumente a inclinação apenas enquanto mantém equilíbrio e controle.",
+     "support": "Chão.",
+     "caution": "Faça perto de uma parede se precisar de apoio de equilíbrio; não use apoio móvel.",
+     "obj": "Treinar o padrão de dobrar o quadril com equilíbrio.",
+     "caps": [
+      "força de pernas",
+      "resistência muscular",
+      "equilíbrio"
+     ],
+     "musc": "glúteos, isquiotibiais, lombar e core",
+     "start": "Em pé num pé, joelho levemente flexionado.",
+     "steps": [
+      "Leve o quadril para trás.",
+      "Incline o tronco mantendo a coluna reta.",
+      "Estenda a perna livre para trás.",
+      "Volte à posição inicial."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Curvar as costas",
+      "Girar o quadril"
+     ],
+     "fixes": [
+      "Mantenha a coluna longa",
+      "Mantenha os quadris paralelos"
+     ],
+     "safety": "Faça perto de uma parede se precisar de apoio de equilíbrio; não use apoio móvel.",
+     "beginner": "Se estiver difícil, volte para “Passada lateral curta” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente a inclinação apenas enquanto mantém equilíbrio e controle.",
+     "dose": "3 séries de 6 a 10 repetições por lado."
+    },
+    {
+     "id": "legs-07",
+     "name": "Ponte de glúteos",
+     "level": "iniciante",
+     "cue": "Deitado de costas, joelhos dobrados; pressione os pés no chão e eleve o quadril sem arquear a lombar.",
+     "next": "Pause 1–2 segundos no topo; depois experimente a versão unilateral.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Ativar glúteos e posteriores de coxa.",
+     "caps": [
+      "força de pernas",
+      "resistência muscular",
+      "equilíbrio"
+     ],
+     "musc": "glúteos, isquiotibiais e core",
+     "start": "Deitado de costas, joelhos dobrados e pés no chão.",
+     "steps": [
+      "Pressione os pés no chão.",
+      "Eleve o quadril até alinhar com os joelhos.",
+      "Contraia os glúteos.",
+      "Desça devagar."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Arquear a lombar",
+      "Elevar demais"
+     ],
+     "fixes": [
+      "Contraia o abdômen",
+      "Eleve até alinhar"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Se estiver difícil, volte para “Hinge unilateral” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Pause 1–2 segundos no topo; depois experimente a versão unilateral.",
+     "dose": "3 séries de 10 a 15 repetições."
+    },
+    {
+     "id": "legs-08",
+     "name": "Ponte unilateral",
+     "level": "intermediário",
+     "cue": "Deitado, um pé apoiado e o outro suspenso; eleve o quadril mantendo a pelve nivelada. Faça os dois lados.",
+     "next": "Aumente o controle antes das repetições; retorne à ponte bilateral se a pelve girar.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Treinar a força unilateral e a estabilidade da pelve.",
+     "caps": [
+      "força de pernas",
+      "resistência muscular",
+      "equilíbrio"
+     ],
+     "musc": "glúteos, isquiotibiais e core",
+     "start": "Deitado, um pé apoiado e o outro suspenso.",
+     "steps": [
+      "Eleve o quadril mantendo a pelve nivelada.",
+      "Contraia os glúteos.",
+      "Pause no topo.",
+      "Desça devagar."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Girar a pelve",
+      "Arquear a lombar"
+     ],
+     "fixes": [
+      "Mantenha o quadril nivelado",
+      "Contraia o abdômen"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Se estiver difícil, volte para “Ponte de glúteos” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente o controle antes das repetições; retorne à ponte bilateral se a pelve girar.",
+     "dose": "3 séries de 6 a 10 repetições por lado."
+    },
+    {
+     "id": "legs-09",
+     "name": "Elevação de panturrilha",
+     "level": "iniciante",
+     "cue": "Em pé, suba na ponta dos pés e desça devagar, com peso distribuído entre os dedos.",
+     "next": "Aumente a pausa no alto; depois passe à versão unilateral.",
+     "support": "Chão.",
+     "caution": "Use a parede apenas para equilíbrio se necessário.",
+     "obj": "Fortalecer as panturrilhas e a estabilidade do tornozelo.",
+     "caps": [
+      "força de pernas",
+      "resistência muscular",
+      "equilíbrio"
+     ],
+     "musc": "gastrocnêmio, sóleo e músculos do pé",
+     "start": "Em pé, pés na largura do quadril.",
+     "steps": [
+      "Suba na ponta dos pés.",
+      "Pause no topo.",
+      "Desça devagar.",
+      "Mantenha o peso distribuído."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Rolar os tornozelos para fora",
+      "Descer rápido"
+     ],
+     "fixes": [
+      "Mantenha o peso sobre o dedão e o dedo seguinte",
+      "Desça devagar"
+     ],
+     "safety": "Use a parede apenas para equilíbrio se necessário.",
+     "beginner": "Se estiver difícil, volte para “Ponte unilateral” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente a pausa no alto; depois passe à versão unilateral.",
+     "dose": "3 séries de 12 a 20 repetições."
+    },
+    {
+     "id": "legs-10",
+     "name": "Elevação unilateral de panturrilha",
+     "level": "intermediário",
+     "cue": "Em pé num pé, suba e desça o calcanhar com amplitude confortável; troque o lado.",
+     "next": "Aumente o controle e o tempo de descida antes de buscar mais repetições.",
+     "support": "Chão.",
+     "caution": "Use parede para equilíbrio se necessário; não faça se causar dor no tendão ou tornozelo.",
+     "obj": "Aumentar a força e o equilíbrio da panturrilha.",
+     "caps": [
+      "força de pernas",
+      "resistência muscular",
+      "equilíbrio"
+     ],
+     "musc": "gastrocnêmio, sóleo e músculos do pé",
+     "start": "Em pé num pé, com apoio leve se precisar.",
+     "steps": [
+      "Suba na ponta do pé.",
+      "Pause no topo.",
+      "Desça devagar.",
+      "Troque de lado."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Perder o equilíbrio",
+      "Amplitude curta"
+     ],
+     "fixes": [
+      "Apoie uma mão em uma parede",
+      "Desça por completo com controle"
+     ],
+     "safety": "Use parede para equilíbrio se necessário; não faça se causar dor no tendão ou tornozelo.",
+     "beginner": "Se estiver difícil, volte para “Elevação de panturrilha” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente o controle e o tempo de descida antes de buscar mais repetições.",
+     "dose": "3 séries de 8 a 15 repetições por lado."
+    },
+    {
+     "id": "legs-11",
+     "name": "Agachamento pistol (Pistol Squat)",
+     "level": "avançado",
+     "cue": "Agache em uma perna só com a outra estendida à frente, controlando o equilíbrio.",
+     "next": "Aumente a profundidade e a descida lenta.",
+     "support": "Chão firme e antiderrapante.",
+     "caution": "Exige mobilidade de tornozelo e força; use apoio de parede ou cadeira se precisar.",
+     "obj": "Desenvolver força unilateral, mobilidade e equilíbrio das pernas.",
+     "caps": [
+      "força unilateral",
+      "equilíbrio",
+      "mobilidade"
+     ],
+     "musc": "quadríceps, glúteos, isquiotibiais, panturrilha e core",
+     "start": "Em pé sobre uma perna, a outra estendida à frente e braços à frente para equilíbrio.",
+     "steps": [
+      "Leve o quadril para trás e para baixo, dobrando o joelho de apoio.",
+      "Mantenha o calcanhar no chão e o joelho alinhado com o pé.",
+      "Desça até onde conseguir sem perder a postura.",
+      "Empurre o chão para subir.",
+      "Troque de perna."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Calcanhar saindo do chão",
+      "Joelho para dentro",
+      "Cair no fundo do movimento"
+     ],
+     "fixes": [
+      "Eleve um pouco o calcanhar com um apoio fino e trabalhe a mobilidade",
+      "Empurre o joelho para fora",
+      "Desça em 3 segundos e use apoio"
+     ],
+     "safety": "Pare se sentir dor no joelho.",
+     "beginner": "Agache até uma cadeira ou segure em um apoio firme.",
+     "progression": "Faça a descida lenta e aumente a amplitude.",
+     "dose": "3 a 5 séries de 1 a 5 repetições por perna.",
+     "prereq": "Pré-requisito: agachamento livre profundo e agachamento dividido. Assistência: segure em um apoio firme ou agache até uma cadeira.",
+     "anim": "x2d-pistol"
+    },
+    {
+     "id": "legs-12",
+     "name": "Shrimp squat",
+     "level": "avançado",
+     "cue": "Segure o pé de trás e desça até o joelho de trás quase tocar o chão, com o tronco ereto.",
+     "next": "Aumente a descida lenta e a amplitude.",
+     "support": "Chão firme e antiderrapante.",
+     "caution": "Controle a descida para proteger o joelho.",
+     "obj": "Treinar força unilateral dos quadríceps e controle do joelho.",
+     "caps": [
+      "força unilateral",
+      "equilíbrio",
+      "controle do joelho"
+     ],
+     "musc": "quadríceps, glúteos e core",
+     "start": "Em pé sobre uma perna, com o outro joelho dobrado e o pé segurado atrás.",
+     "steps": [
+      "Segure o pé de trás com a mão do mesmo lado.",
+      "Desça flexionando o joelho de apoio.",
+      "Leve o joelho de trás quase ao chão.",
+      "Mantenha o tronco ereto.",
+      "Empurre o chão e suba."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Tronco muito inclinado",
+      "Joelho para dentro",
+      "Descer rápido"
+     ],
+     "fixes": [
+      "Mantenha o peito aberto",
+      "Empurre o joelho para fora",
+      "Desça em 3 segundos"
+     ],
+     "safety": "Pare se sentir dor no joelho.",
+     "beginner": "Apoie uma mão na parede e faça amplitude parcial.",
+     "progression": "Aumente a descida lenta e a amplitude.",
+     "dose": "3 séries de 3 a 6 repetições por perna.",
+     "prereq": "Pré-requisito: agachamento dividido e afundo reverso. Assistência: apoio da mão em uma parede.",
+     "anim": "x2d-shrimp"
+    },
+    {
+     "id": "legs-13",
+     "name": "Agachamento búlgaro (Bulgarian Split Squat)",
+     "level": "avançado",
+     "cue": "Pé de trás apoiado em um banco; desça na vertical sobre a perna da frente.",
+     "next": "Aumente a profundidade e a descida lenta.",
+     "support": "Banco ou sofá firme.",
+     "caution": "O banco deve ser firme e estável.",
+     "obj": "Fortalecer quadríceps e glúteos com carga unilateral.",
+     "caps": [
+      "força unilateral",
+      "equilíbrio",
+      "resistência muscular"
+     ],
+     "musc": "quadríceps, glúteos e isquiotibiais",
+     "start": "Em pé de costas para um banco, com o peito do pé de trás apoiado e o pé da frente afastado.",
+     "steps": [
+      "Posicione o pé da frente a cerca de um passo do banco.",
+      "Desça na vertical, dobrando os dois joelhos.",
+      "Mantenha o joelho da frente alinhado com o pé.",
+      "Empurre o pé da frente e suba.",
+      "Troque de perna."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Pé da frente muito perto",
+      "Joelho para dentro",
+      "Tronco muito inclinado"
+     ],
+     "fixes": [
+      "Afaste mais o pé da frente",
+      "Empurre o joelho para fora",
+      "Mantenha o peito aberto"
+     ],
+     "safety": "Use um apoio estável e pare se sentir dor no joelho.",
+     "beginner": "Apoie uma mão na parede e reduza a amplitude.",
+     "progression": "Aumente a descida lenta e a amplitude.",
+     "dose": "3 séries de 6 a 10 repetições por perna.",
+     "prereq": "Pré-requisito: agachamento dividido (já no catálogo). Assistência: apoio da mão e menor amplitude.",
+     "anim": "x2d-bulgaro"
+    },
+    {
+     "id": "legs-14",
+     "name": "Afundo frontal (Forward Lunge)",
+     "level": "intermediário",
+     "cue": "Dê um passo à frente, desça até os dois joelhos formarem cerca de 90° e empurre o chão para voltar.",
+     "next": "Aumente a descida lenta, faça a versão caminhando e depois com salto alternado.",
+     "support": "Piso antiderrapante e espaço livre à frente.",
+     "caution": "Controle a frenagem do passo para proteger o joelho da frente.",
+     "obj": "Fortalecer quadríceps e glúteos e treinar a frenagem do passo à frente, útil para o footwork do boxe.",
+     "caps": [
+      "força unilateral",
+      "equilíbrio",
+      "footwork"
+     ],
+     "musc": "quadríceps, glúteos, isquiotibiais e core",
+     "start": "Em pé, pés na largura do quadril, postura alta e mãos no quadril ou em guarda.",
+     "steps": [
+      "Dê um passo à frente de cerca de um passo e meio.",
+      "Desça dobrando os dois joelhos até cerca de 90°, com o tronco ereto.",
+      "Mantenha o joelho da frente alinhado com o pé e o calcanhar apoiado.",
+      "Empurre o chão com o pé da frente para voltar à posição inicial.",
+      "Alterne a perna."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Passo curto demais, com o joelho passando muito à frente do pé",
+      "Tronco inclinado à frente",
+      "Joelho da frente caindo para dentro"
+     ],
+     "fixes": [
+      "Dê um passo mais longo e mantenha a canela quase vertical",
+      "Mantenha o peito aberto e o olhar à frente",
+      "Empurre o joelho para fora, alinhado ao pé"
+     ],
+     "safety": "Pare se sentir dor no joelho; comece com amplitude curta.",
+     "beginner": "Faça a passada para trás (já no catálogo) ou reduza a profundidade, apoiando uma mão na parede.",
+     "progression": "Aumente a descida lenta, faça a versão caminhando e depois com salto alternado.",
+     "dose": "3 séries de 6 a 10 repetições por perna.",
+     "prereq": "Pré-requisito: agachamento livre e passada para trás (já no catálogo). Assistência: apoie uma mão na parede e reduza a profundidade.",
+     "anim": "x2d-afundo"
+    },
+    {
+     "id": "legs-15",
+     "name": "Agachamento skater (Skater Squat)",
+     "level": "avançado",
+     "cue": "Em uma perna, leve a outra para trás e agache até o joelho de trás quase tocar o chão.",
+     "next": "Aumente a profundidade e a descida lenta.",
+     "support": "Chão firme e antiderrapante.",
+     "caution": "Controle o joelho de apoio e não bata o joelho no chão.",
+     "obj": "Treinar força unilateral e equilíbrio com o tronco inclinado.",
+     "caps": [
+      "força unilateral",
+      "equilíbrio",
+      "controle do joelho"
+     ],
+     "musc": "quadríceps, glúteos, adutores e core",
+     "start": "Em pé sobre uma perna, com a outra levada para trás e os braços à frente.",
+     "steps": [
+      "Incline o tronco à frente e leve o quadril para trás.",
+      "Desça flexionando o joelho de apoio.",
+      "Leve o joelho de trás quase ao chão.",
+      "Mantenha o joelho de apoio alinhado com o pé.",
+      "Empurre o chão e suba."
+     ],
+     "breath": "Inspire ao descer e expire ao subir.",
+     "errors": [
+      "Joelho para dentro",
+      "Bater o joelho no chão",
+      "Perder o equilíbrio"
+     ],
+     "fixes": [
+      "Empurre o joelho para fora",
+      "Desça em 3 segundos e pare antes do chão",
+      "Segure em um apoio"
+     ],
+     "safety": "Pare se sentir dor no joelho.",
+     "beginner": "Segure em um apoio e toque levemente o pé de trás no chão.",
+     "progression": "Aumente a descida lenta e a amplitude.",
+     "dose": "3 séries de 3 a 6 repetições por perna.",
+     "prereq": "Pré-requisito: agachamento dividido e afundo reverso. Assistência: segure em um apoio e toque o pé de trás no chão.",
+     "anim": "x2d-skater-squat"
+    }
+   ]
+  },
+  {
+   "id": "core",
+   "label": "Core",
+   "items": [
+    {
+     "id": "core-01",
+     "name": "Dead bug",
+     "level": "iniciante",
+     "cue": "Deitado de costas, lombar confortável; mova devagar um braço e a perna oposta sem deixar o tronco girar.",
+     "next": "Aumente o alcance só enquanto mantém o controle da pelve.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Treinar o controle da coluna e dos membros em movimento.",
+     "caps": [
+      "estabilidade do tronco",
+      "resistência muscular",
+      "controle da pelve"
+     ],
+     "musc": "reto abdominal, transverso, oblíquos e lombar",
+     "start": "Deitado de costas, braços para cima e joelhos a 90°.",
+     "steps": [
+      "Mantenha a lombar confortável no chão.",
+      "Estenda devagar um braço e a perna oposta.",
+      "Volte ao centro.",
+      "Alterne o lado."
+     ],
+     "breath": "Respire de forma contínua, sem prender o ar; expire no esforço.",
+     "errors": [
+      "Arquear a lombar",
+      "Mover rápido"
+     ],
+     "fixes": [
+      "Reduza a amplitude",
+      "Faça lento e respire"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Reduza a amplitude, o número de repetições e o tempo, e descanse mais entre as séries.",
+     "progression": "Aumente o alcance só enquanto mantém o controle da pelve.",
+     "dose": "3 séries de 6 a 10 repetições por lado."
+    },
+    {
+     "id": "core-02",
+     "name": "Bird dog",
+     "level": "iniciante",
+     "cue": "Em quatro apoios, estenda braço e perna opostos sem girar a pelve; retorne e alterne.",
+     "next": "Faça uma pausa curta na extensão sem arquear a lombar.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Treinar a estabilidade do tronco com movimento de braços e pernas.",
+     "caps": [
+      "estabilidade do tronco",
+      "resistência muscular",
+      "controle da pelve"
+     ],
+     "musc": "reto abdominal, transverso, oblíquos e lombar",
+     "start": "Em quatro apoios, mãos sob os ombros e joelhos sob o quadril.",
+     "steps": [
+      "Estenda braço e perna opostos.",
+      "Mantenha a pelve nivelada.",
+      "Pause por 1 segundo.",
+      "Volte e alterne."
+     ],
+     "breath": "Respire de forma contínua, sem prender o ar; expire no esforço.",
+     "errors": [
+      "Girar o quadril",
+      "Arquear a lombar"
+     ],
+     "fixes": [
+      "Reduza a amplitude",
+      "Contraia o abdômen"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Se estiver difícil, volte para “Dead bug” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Faça uma pausa curta na extensão sem arquear a lombar.",
+     "dose": "3 séries de 6 a 10 repetições por lado."
+    },
+    {
+     "id": "core-03",
+     "name": "Abdominal tradicional (crunch)",
+     "level": "iniciante",
+     "cue": "Deitado de costas, joelhos dobrados e pés no chão. Cruze os braços no peito, expire e eleve apenas os ombros e a parte alta das costas; desça devagar.",
+     "next": "Aumente o controle e as repetições sem puxar o pescoço.",
+     "support": "Chão.",
+     "caution": "Se o pescoço incomodar, reduza a amplitude e mantenha as mãos cruzadas no peito.",
+     "obj": "Fortalecer a parte superior do abdômen de forma controlada.",
+     "caps": [
+      "estabilidade do tronco",
+      "resistência muscular",
+      "controle da pelve"
+     ],
+     "musc": "reto abdominal",
+     "start": "Deitado de costas, joelhos dobrados e pés no chão.",
+     "steps": [
+      "Cruze os braços no peito.",
+      "Eleve os ombros do chão.",
+      "Contraia o abdômen.",
+      "Desça devagar."
+     ],
+     "breath": "Respire de forma contínua, sem prender o ar; expire no esforço.",
+     "errors": [
+      "Puxar o pescoço",
+      "Usar impulso"
+     ],
+     "fixes": [
+      "Olhe para o teto",
+      "Suba devagar"
+     ],
+     "safety": "Se o pescoço incomodar, reduza a amplitude e mantenha as mãos cruzadas no peito.",
+     "beginner": "Se estiver difícil, volte para “Bird dog” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente o controle e as repetições sem puxar o pescoço.",
+     "dose": "3 séries de 8 a 15 repetições."
+    },
+    {
+     "id": "core-04",
+     "name": "Abdominal supra com pausa",
+     "level": "base",
+     "cue": "Deitado de costas, joelhos dobrados; mãos deslizam pelas coxas em direção aos joelhos enquanto as escápulas saem do chão. Pause 1 segundo e retorne.",
+     "next": "Aumente a pausa até 2 segundos mantendo o pescoço relaxado e a lombar confortável.",
+     "support": "Chão.",
+     "caution": "Não puxe a cabeça nem force a lombar.",
+     "obj": "Aumentar o controle do abdômen superior.",
+     "caps": [
+      "estabilidade do tronco",
+      "resistência muscular",
+      "controle da pelve"
+     ],
+     "musc": "reto abdominal",
+     "start": "Deitado de costas, joelhos dobrados, mãos nas coxas.",
+     "steps": [
+      "Deslize as mãos pelas coxas.",
+      "Eleve os ombros.",
+      "Pause por 1 segundo.",
+      "Desça devagar."
+     ],
+     "breath": "Respire de forma contínua, sem prender o ar; expire no esforço.",
+     "errors": [
+      "Subir demais",
+      "Prender a respiração"
+     ],
+     "fixes": [
+      "Suba apenas até as escápulas saírem do chão",
+      "Respire de forma regular"
+     ],
+     "safety": "Não puxe a cabeça nem force a lombar.",
+     "beginner": "Se estiver difícil, volte para “Abdominal tradicional (crunch)” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente a pausa até 2 segundos mantendo o pescoço relaxado e a lombar confortável.",
+     "dose": "3 séries de 8 a 12 repetições."
+    },
+    {
+     "id": "core-05",
+     "name": "Prancha nos joelhos",
+     "level": "iniciante",
+     "cue": "Apoie antebraços e joelhos; mantenha cabeça, quadril e tronco alinhados e respire normalmente.",
+     "next": "Aumente o tempo em pequenos passos até 20–30 segundos; depois experimente a prancha completa.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Aprender a estabilidade do tronco com carga reduzida.",
+     "caps": [
+      "estabilidade do tronco",
+      "resistência muscular",
+      "controle da pelve"
+     ],
+     "musc": "reto abdominal, transverso, oblíquos e lombar",
+     "start": "Antebraços e joelhos no chão, corpo alinhado.",
+     "steps": [
+      "Alinhe cabeça, quadril e tronco.",
+      "Contraia o abdômen e o glúteo.",
+      "Respire de forma regular.",
+      "Mantenha o tempo e desça com cuidado."
+     ],
+     "breath": "Respire de forma contínua, sem prender o ar; expire no esforço.",
+     "errors": [
+      "Quadril elevado ou caído",
+      "Prender a respiração"
+     ],
+     "fixes": [
+      "Mantenha a linha reta",
+      "Respire de forma regular"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Se estiver difícil, volte para “Abdominal supra com pausa” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente o tempo em pequenos passos até 20–30 segundos; depois experimente a prancha completa.",
+     "dose": "3 a 4 séries de 15 a 30 segundos."
+    },
+    {
+     "id": "core-06",
+     "name": "Prancha frontal",
+     "level": "base",
+     "cue": "Apoie antebraços e pontas dos pés; mantenha o corpo alinhado sem deixar o quadril cair ou subir demais.",
+     "next": "Aumente o tempo mantendo a forma; não prolongue se a lombar começar a ceder.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Desenvolver a resistência do tronco.",
+     "caps": [
+      "estabilidade do tronco",
+      "resistência muscular",
+      "controle da pelve"
+     ],
+     "musc": "reto abdominal, transverso, oblíquos e lombar",
+     "start": "Antebraços e pontas dos pés no chão, corpo alinhado.",
+     "steps": [
+      "Alinhe cabeça, quadril e tornozelos.",
+      "Contraia abdômen e glúteos.",
+      "Respire de forma regular.",
+      "Desça com cuidado."
+     ],
+     "breath": "Respire de forma contínua, sem prender o ar; expire no esforço.",
+     "errors": [
+      "Quadril caído",
+      "Quadril elevado"
+     ],
+     "fixes": [
+      "Contraia o abdômen e o glúteo",
+      "Alinhe o corpo"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Se estiver difícil, volte para “Prancha nos joelhos” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente o tempo mantendo a forma; não prolongue se a lombar começar a ceder.",
+     "dose": "3 a 4 séries de 15 a 40 segundos."
+    },
+    {
+     "id": "core-07",
+     "name": "Prancha lateral com joelhos",
+     "level": "iniciante",
+     "cue": "De lado, antebraço no chão e joelhos dobrados; eleve o quadril mantendo ombro, quadril e joelhos alinhados.",
+     "next": "Aumente o tempo controlado; depois estenda as pernas.",
+     "support": "Chão.",
+     "caution": "",
+     "obj": "Treinar a estabilidade lateral do tronco com carga reduzida.",
+     "caps": [
+      "estabilidade do tronco",
+      "resistência muscular",
+      "controle da pelve"
+     ],
+     "musc": "oblíquos, quadrado lombar e glúteo médio",
+     "start": "De lado, antebraço no chão e joelhos dobrados.",
+     "steps": [
+      "Eleve o quadril alinhando ombros, quadril e joelhos.",
+      "Mantenha a posição.",
+      "Respire de forma regular.",
+      "Desça devagar."
+     ],
+     "breath": "Respire de forma contínua, sem prender o ar; expire no esforço.",
+     "errors": [
+      "Quadril para trás",
+      "Ombro elevado"
+     ],
+     "fixes": [
+      "Empurre o quadril à frente",
+      "Afaste o ombro da orelha"
+     ],
+     "safety": "Faça com controle e pare se sentir dor.",
+     "beginner": "Se estiver difícil, volte para “Prancha frontal” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente o tempo controlado; depois estenda as pernas.",
+     "dose": "3 séries de 15 a 30 segundos por lado."
+    },
+    {
+     "id": "core-08",
+     "name": "Prancha lateral completa",
+     "level": "intermediário",
+     "cue": "Apoie o antebraço e a lateral dos pés; eleve o quadril sem girar o tronco. Faça os dois lados.",
+     "next": "Aumente o tempo sem perder o alinhamento; regresse aos joelhos se necessário.",
+     "support": "Chão.",
+     "caution": "Não deixe o ombro afundar; pare se houver dor no ombro.",
+     "obj": "Desenvolver a estabilidade lateral completa.",
+     "caps": [
+      "estabilidade do tronco",
+      "resistência muscular",
+      "controle da pelve"
+     ],
+     "musc": "oblíquos, quadrado lombar e glúteo médio",
+     "start": "De lado, antebraço no chão e lateral dos pés apoiada.",
+     "steps": [
+      "Eleve o quadril sem girar o tronco.",
+      "Mantenha o corpo em linha reta.",
+      "Respire de forma regular.",
+      "Desça com cuidado."
+     ],
+     "breath": "Respire de forma contínua, sem prender o ar; expire no esforço.",
+     "errors": [
+      "Quadril caído",
+      "Girar o tronco"
+     ],
+     "fixes": [
+      "Eleve o quadril e alinhe o corpo",
+      "Mantenha ombros e quadril na mesma linha"
+     ],
+     "safety": "Não deixe o ombro afundar; pare se houver dor no ombro.",
+     "beginner": "Se estiver difícil, volte para “Prancha lateral com joelhos” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Aumente o tempo sem perder o alinhamento; regresse aos joelhos se necessário.",
+     "dose": "3 séries de 15 a 30 segundos por lado."
+    },
+    {
+     "id": "core-09",
+     "name": "Abdominal infra (reverse crunch)",
+     "level": "base",
+     "cue": "Deitado de costas, joelhos flexionados sobre o quadril; contraia o abdômen e enrole a pelve para elevar o sacro poucos centímetros. Desça sem embalo.",
+     "next": "Controle a descida; só aumente a alavanca estendendo levemente as pernas se a lombar continuar estável.",
+     "support": "Chão.",
+     "caution": "Não balance as pernas nem force a lombar; reduza a amplitude se perder o controle.",
+     "obj": "Trabalhar a parte inferior do abdômen com controle.",
+     "caps": [
+      "estabilidade do tronco",
+      "resistência muscular",
+      "controle da pelve"
+     ],
+     "musc": "reto abdominal e flexores do quadril",
+     "start": "Deitado de costas, joelhos flexionados sobre o quadril.",
+     "steps": [
+      "Contraia o abdômen.",
+      "Eleve o quadril alguns centímetros.",
+      "Desça devagar.",
+      "Mantenha a lombar controlada."
+     ],
+     "breath": "Respire de forma contínua, sem prender o ar; expire no esforço.",
+     "errors": [
+      "Balançar as pernas",
+      "Arquear a lombar"
+     ],
+     "fixes": [
+      "Faça devagar",
+      "Reduza a amplitude"
+     ],
+     "safety": "Não balance as pernas nem force a lombar; reduza a amplitude se perder o controle.",
+     "beginner": "Se estiver difícil, volte para “Prancha lateral completa” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Controle a descida; só aumente a alavanca estendendo levemente as pernas se a lombar continuar estável.",
+     "dose": "3 séries de 8 a 12 repetições."
+    },
+    {
+     "id": "core-10",
+     "name": "Toque no ombro em prancha",
+     "level": "intermediário",
+     "cue": "Em prancha alta, toque uma mão no ombro oposto sem balançar a pelve; alterne devagar.",
+     "next": "Afaste um pouco os pés para facilitar; aproxime-os apenas quando houver controle.",
+     "support": "Chão.",
+     "caution": "Use a versão nos joelhos se o punho ou ombro incomodar.",
+     "obj": "Treinar a estabilidade do tronco com movimento de braços.",
+     "caps": [
+      "estabilidade do tronco",
+      "resistência muscular",
+      "controle da pelve"
+     ],
+     "musc": "reto abdominal, transverso, oblíquos e lombar e ombros",
+     "start": "Em prancha alta, mãos sob os ombros.",
+     "steps": [
+      "Contraia abdômen e glúteos.",
+      "Toque uma mão no ombro oposto.",
+      "Mantenha a pelve parada.",
+      "Alterne."
+     ],
+     "breath": "Respire de forma contínua, sem prender o ar; expire no esforço.",
+     "errors": [
+      "Balançar o quadril",
+      "Perder o alinhamento"
+     ],
+     "fixes": [
+      "Afaste mais os pés",
+      "Faça devagar"
+     ],
+     "safety": "Use a versão nos joelhos se o punho ou ombro incomodar.",
+     "beginner": "Se estiver difícil, volte para “Abdominal infra (reverse crunch)” ou reduza a amplitude, as repetições e o tempo.",
+     "progression": "Afaste um pouco os pés para facilitar; aproxime-os apenas quando houver controle.",
+     "dose": "3 séries de 6 a 10 repetições por lado."
+    },
+    {
+     "id": "core-11",
+     "name": "Abdominal bicicleta",
+     "level": "base",
+     "cue": "Alterne cotovelo e joelho opostos em ritmo controlado, sem puxar o pescoço.",
+     "next": "Faça uma pausa de 1 segundo a cada lado e aumente as repetições.",
+     "support": "Sem equipamento, em piso firme (colchonete opcional).",
+     "caution": "Mantenha o pescoço relaxado e a lombar sob controle.",
+     "obj": "Fortalecer o reto abdominal e os oblíquos com rotação controlada do tronco.",
+     "caps": [
+      "força do abdômen",
+      "rotação do tronco",
+      "coordenação"
+     ],
+     "musc": "reto abdominal, oblíquos e flexores do quadril",
+     "start": "Deitado de costas, mãos leves atrás da cabeça, joelhos flexionados e pés fora do chão.",
+     "steps": [
+      "Eleve os ombros do chão contraindo o abdômen.",
+      "Leve o cotovelo direito em direção ao joelho esquerdo e estenda a outra perna.",
+      "Volte ao centro sem apoiar os ombros e leve o outro cotovelo ao joelho oposto.",
+      "Alterne em ritmo lento e controlado.",
+      "Ao terminar, apoie os ombros e relaxe."
+     ],
+     "breath": "Expire ao levar o cotovelo ao joelho e inspire ao voltar.",
+     "errors": [
+      "Puxar o pescoço com as mãos",
+      "Mexer só os cotovelos, sem girar o tronco",
+      "Fazer rápido demais"
+     ],
+     "fixes": [
+      "Deixe as mãos leves e olhe para o teto",
+      "Gire o tronco a partir das costelas",
+      "Faça devagar, com uma pausa curta a cada lado"
+     ],
+     "safety": "Pare se sentir dor no pescoço ou na lombar.",
+     "beginner": "Mantenha os pés apoiados no chão e alterne os joelhos com menos amplitude.",
+     "progression": "Faça pausa de 1 segundo a cada lado e aumente as repetições.",
+     "dose": "3 séries de 10 a 20 repetições, contando cada lado."
+    },
+    {
+     "id": "core-12",
+     "name": "Elevação de pernas deitado",
+     "level": "base",
+     "cue": "Com a lombar firme no chão, eleve as pernas juntas e desça devagar sem encostar os pés.",
+     "next": "Estenda as pernas e desça em 3 segundos.",
+     "support": "Sem equipamento, em piso firme (colchonete opcional).",
+     "caution": "Se a lombar sair do chão, reduza a amplitude ou dobre os joelhos.",
+     "obj": "Fortalecer a parte inferior do abdômen e os flexores do quadril com controle da lombar.",
+     "caps": [
+      "força do abdômen",
+      "controle da pelve",
+      "resistência muscular"
+     ],
+     "musc": "reto abdominal (parte inferior), flexores do quadril e transverso",
+     "start": "Deitado de costas, pernas estendidas e juntas, mãos ao lado do corpo ou sob a lombar.",
+     "steps": [
+      "Pressione a lombar suavemente contra o chão, contraindo o abdômen.",
+      "Eleve as pernas juntas até formar cerca de 90° com o tronco.",
+      "Desça devagar sem encostar os pés no chão.",
+      "Pare a descida antes de a lombar sair do chão.",
+      "Repita no mesmo ritmo."
+     ],
+     "breath": "Expire ao subir as pernas e inspire ao descer.",
+     "errors": [
+      "Arquear a lombar na descida",
+      "Usar impulso",
+      "Prender a respiração"
+     ],
+     "fixes": [
+      "Reduza a amplitude e mantenha a lombar firme no chão",
+      "Suba e desça devagar",
+      "Respire de forma contínua"
+     ],
+     "safety": "Evite se sentir dor na lombar; flexione os joelhos para reduzir a carga.",
+     "beginner": "Flexione os joelhos e eleve as pernas dobradas.",
+     "progression": "Estenda as pernas e desça em 3 segundos.",
+     "dose": "3 séries de 8 a 12 repetições."
+    },
+    {
+     "id": "core-13",
+     "name": "Hollow hold (posição do barco)",
+     "level": "intermediário",
+     "cue": "Deitado, eleve ombros e pernas com a lombar no chão e sustente a posição.",
+     "next": "Estenda mais braços e pernas e aumente o tempo.",
+     "support": "Sem equipamento, em piso firme (colchonete opcional).",
+     "caution": "Se a lombar sair do chão, dobre os joelhos.",
+     "obj": "Desenvolver força isométrica de todo o abdômen e controle do tronco.",
+     "caps": [
+      "resistência muscular",
+      "estabilidade do tronco",
+      "controle da pelve"
+     ],
+     "musc": "reto abdominal, transverso, oblíquos e flexores do quadril",
+     "start": "Deitado de costas, braços estendidos acima da cabeça e pernas estendidas.",
+     "steps": [
+      "Pressione a lombar no chão, contraindo o abdômen.",
+      "Eleve os ombros e as pernas alguns centímetros.",
+      "Mantenha os braços junto às orelhas e o queixo levemente recolhido.",
+      "Sustente a posição respirando de forma regular.",
+      "Solte devagar."
+     ],
+     "breath": "Respire de forma curta e regular, sem prender o ar.",
+     "errors": [
+      "Lombar saindo do chão",
+      "Pescoço projetado à frente",
+      "Prender a respiração"
+     ],
+     "fixes": [
+      "Dobre os joelhos ou eleve menos as pernas",
+      "Olhe para os joelhos e recolha levemente o queixo",
+      "Respire em ritmo curto"
+     ],
+     "safety": "Interrompa se sentir dor na lombar ou no pescoço.",
+     "beginner": "Dobre os joelhos e deixe os braços ao lado do corpo.",
+     "progression": "Estenda braços e pernas e aumente o tempo até 30 segundos.",
+     "dose": "3 a 4 séries de 15 a 30 segundos."
+    },
+    {
+     "id": "core-14",
+     "name": "Rotação russa sem peso",
+     "level": "base",
+     "cue": "Sentado e inclinado para trás, gire o tronco de um lado para o outro com as mãos juntas.",
+     "next": "Eleve os pés do chão e aumente a amplitude do giro.",
+     "support": "Sem equipamento, em piso firme (colchonete opcional).",
+     "caution": "Mantenha a coluna alongada e os giros controlados.",
+     "obj": "Trabalhar os oblíquos e a rotação controlada do tronco.",
+     "caps": [
+      "rotação do tronco",
+      "força do abdômen",
+      "equilíbrio"
+     ],
+     "musc": "oblíquos, reto abdominal e flexores do quadril",
+     "start": "Sentado, joelhos dobrados, tronco inclinado para trás cerca de 45°, mãos juntas à frente do peito e pés no chão.",
+     "steps": [
+      "Mantenha a coluna alongada e o abdômen contraído.",
+      "Gire o tronco para um lado, levando as mãos ao lado do quadril.",
+      "Volte ao centro.",
+      "Gire para o outro lado.",
+      "Mantenha o ritmo controlado."
+     ],
+     "breath": "Expire ao girar e inspire ao voltar ao centro.",
+     "errors": [
+      "Curvar as costas",
+      "Girar só os braços",
+      "Inclinar demais para trás"
+     ],
+     "fixes": [
+      "Mantenha o peito aberto e a coluna longa",
+      "Gire o tronco inteiro, a partir das costelas",
+      "Reduza a inclinação do tronco"
+     ],
+     "safety": "Pare se sentir dor na lombar; mantenha os pés no chão se perder o equilíbrio.",
+     "beginner": "Mantenha os pés apoiados no chão e faça giros curtos.",
+     "progression": "Eleve os pés do chão e aumente a amplitude do giro.",
+     "dose": "3 séries de 12 a 20 giros, contando cada lado."
+    },
+    {
+     "id": "core-15",
+     "name": "Escalador (mountain climber)",
+     "level": "intermediário",
+     "cue": "Em prancha alta, leve um joelho ao peito de cada vez com o quadril estável.",
+     "next": "Aumente a velocidade e o tempo mantendo o quadril estável.",
+     "support": "Sem equipamento, em piso firme (colchonete opcional).",
+     "caution": "Se o quadril subir ou balançar, reduza o ritmo.",
+     "obj": "Fortalecer o abdômen em movimento e elevar a frequência cardíaca.",
+     "caps": [
+      "estabilidade do tronco",
+      "resistência cardiovascular",
+      "coordenação"
+     ],
+     "musc": "reto abdominal, transverso, flexores do quadril, ombros e quadríceps",
+     "start": "Prancha alta, mãos sob os ombros e corpo em linha reta.",
+     "steps": [
+      "Contraia abdômen e glúteos.",
+      "Leve um joelho em direção ao peito.",
+      "Volte a perna e leve o outro joelho.",
+      "Mantenha o quadril baixo e estável.",
+      "Aumente o ritmo só se a postura se mantiver."
+     ],
+     "breath": "Respire em ritmo curto e regular, soltando o ar a cada dois passos.",
+     "errors": [
+      "Quadril muito alto",
+      "Quadril balançando",
+      "Prender a respiração"
+     ],
+     "fixes": [
+      "Mantenha a linha reta da cabeça aos calcanhares",
+      "Contraia o abdômen e faça mais devagar",
+      "Solte o ar a cada dois passos"
+     ],
+     "safety": "Pode sobrecarregar punhos e ombros; apoie as mãos em um degrau firme se precisar.",
+     "beginner": "Faça devagar, com as mãos apoiadas em um sofá ou degrau.",
+     "progression": "Aumente a velocidade e o tempo, mantendo o quadril estável.",
+     "dose": "3 a 4 séries de 20 a 40 segundos."
+    }
+   ]
+  },
+  {
+   "id": "cardio",
+   "label": "Cardio e footwork",
+   "items": [
+    {
+     "id": "cardio-marcha",
+     "name": "Marcha no lugar",
+     "level": "Iniciante",
+     "cue": "Eleve os joelhos de forma alternada, em ritmo constante, com os braços em oposição às pernas.",
+     "next": "Aumente a altura dos joelhos e a duração do bloco.",
+     "support": "Sem equipamento, em piso firme e com espaço livre.",
+     "caution": "Mantenha o tronco alto e apoie os pés com suavidade.",
+     "anim": "mov-marcha",
+     "obj": "Elevar a frequência cardíaca de forma gradual e preparar quadril, joelhos e tornozelos para o treino.",
+     "caps": [
+      "resistência cardiovascular",
+      "coordenação",
+      "consciência corporal"
+     ],
+     "musc": "flexores do quadril, quadríceps, panturrilhas e core",
+     "start": "Em pé, pés na largura do quadril, olhar à frente e braços dobrados ao lado do corpo.",
+     "steps": [
+      "Eleve um joelho até cerca da altura do quadril, ou menos.",
+      "Apoie o pé e eleve o outro joelho.",
+      "Balance os braços em oposição às pernas.",
+      "Mantenha o ritmo regular, sem pular.",
+      "Ao terminar, volte com os dois pés no chão e os braços relaxados."
+     ],
+     "breath": "Respire de forma contínua, pelo nariz e pela boca, sem prender o ar.",
+     "errors": [
+      "Inclinar o tronco para trás",
+      "Bater os pés com força",
+      "Deixar os braços parados"
+     ],
+     "fixes": [
+      "Alongue o tronco e olhe à frente",
+      "Apoie o pé com suavidade, rolando do calcanhar para a ponta",
+      "Dobre os cotovelos e balance os braços"
+     ],
+     "safety": "Use piso firme e calçado confortável; pare se sentir dor nos joelhos.",
+     "beginner": "Marche com joelhos baixos, sem passar da metade da canela.",
+     "progression": "Eleve mais os joelhos e passe para a elevação alternada.",
+     "dose": "3 a 5 blocos de 30 a 45 s, com 15 a 30 s de descanso."
+    },
+    {
+     "id": "cardio-joelhos",
+     "name": "Elevação alternada de joelhos",
+     "level": "Base",
+     "cue": "Corra no lugar elevando os joelhos até o quadril, com apoio rápido na ponta dos pés.",
+     "next": "Aumente o ritmo e depois a duração.",
+     "support": "Sem equipamento, em piso firme e com espaço livre.",
+     "caution": "Se houver dor nos joelhos, use a versão sem impacto.",
+     "anim": "mov-joelhos",
+     "obj": "Desenvolver fôlego, velocidade de pernas e ritmo de apoio.",
+     "caps": [
+      "resistência cardiovascular",
+      "agilidade",
+      "potência de pernas"
+     ],
+     "musc": "flexores do quadril, quadríceps, panturrilhas e core",
+     "start": "Em pé, postura alta, pés na largura do quadril e braços dobrados.",
+     "steps": [
+      "Eleve um joelho com rapidez até a altura do quadril.",
+      "Troque de perna em ritmo curto e regular.",
+      "Mantenha o tronco alto e os braços em oposição às pernas.",
+      "Apoie sobre a parte da frente dos pés, sem bater os calcanhares.",
+      "Reduza o ritmo gradualmente antes de parar."
+     ],
+     "breath": "Mantenha ritmo curto e regular: inspire e expire a cada dois passos.",
+     "errors": [
+      "Joelhos baixos com o tronco inclinado para trás",
+      "Apoio pesado nos calcanhares",
+      "Prender a respiração"
+     ],
+     "fixes": [
+      "Eleve o peito e leve o joelho para cima, não para frente",
+      "Apoie com suavidade na parte da frente do pé",
+      "Conte a respiração em voz baixa"
+     ],
+     "safety": "Evite a versão com impacto se houver dor articular; mantenha piso firme.",
+     "beginner": "Versão sem salto: eleve um joelho de cada vez, em passo firme.",
+     "progression": "Aumente a velocidade e o tempo de cada bloco.",
+     "dose": "4 a 6 blocos de 20 a 30 s, com 20 a 30 s de descanso."
+    },
+    {
+     "id": "cardio-steptouch",
+     "name": "Step-touch lateral",
+     "level": "Iniciante",
+     "cue": "Dê um passo para o lado e junte o outro pé, alternando os lados com os braços acompanhando.",
+     "next": "Aumente a amplitude do passo e o ritmo.",
+     "support": "Sem equipamento, em piso firme e com espaço livre.",
+     "caution": "Evite cruzar os pés e mantenha os joelhos levemente flexionados.",
+     "anim": "mov-steptouch",
+     "obj": "Elevar o ritmo cardíaco com baixo impacto e treinar a coordenação lateral.",
+     "caps": [
+      "resistência cardiovascular",
+      "coordenação",
+      "equilíbrio"
+     ],
+     "musc": "glúteo médio, quadríceps, panturrilhas e core",
+     "start": "Em pé, pés juntos, joelhos levemente flexionados e braços dobrados.",
+     "steps": [
+      "Dê um passo largo para a esquerda.",
+      "Junte o pé direito ao esquerdo, tocando o chão.",
+      "Dê um passo para a direita e junte o outro pé.",
+      "Balance os braços com o movimento.",
+      "Termine com os pés juntos e os braços relaxados."
+     ],
+     "breath": "Respire de forma regular e contínua.",
+     "errors": [
+      "Cruzar os pés",
+      "Passos curtos demais",
+      "Tronco curvado"
+     ],
+     "fixes": [
+      "Mantenha os pés paralelos e afastados",
+      "Dê passos do tamanho dos ombros",
+      "Alongue o tronco"
+     ],
+     "safety": "Use piso antiderrapante e espaço livre de 2 metros.",
+     "beginner": "Faça o movimento mais devagar, com braços relaxados.",
+     "progression": "Passos mais largos e ritmo mais rápido.",
+     "dose": "4 a 6 blocos de 30 a 45 s, com 15 a 30 s de descanso."
+    },
+    {
+     "id": "cardio-calcanhar",
+     "name": "Toque de calcanhar à frente",
+     "level": "Iniciante",
+     "cue": "Estenda uma perna à frente tocando o calcanhar no chão, alternando as pernas com os braços opostos.",
+     "next": "Aumente o ritmo e acrescente o movimento dos braços.",
+     "support": "Sem equipamento, em piso firme e com espaço livre.",
+     "caution": "Mantenha o joelho de apoio levemente flexionado.",
+     "anim": "mov-calcanhar",
+     "obj": "Trabalhar coordenação e o aquecimento de baixo impacto para quadril e tornozelos.",
+     "caps": [
+      "coordenação",
+      "equilíbrio",
+      "mobilidade de quadril"
+     ],
+     "musc": "isquiotibiais, quadríceps e core",
+     "start": "Em pé, pés na largura do quadril, olhar à frente.",
+     "steps": [
+      "Estenda uma perna à frente, tocando o calcanhar no chão.",
+      "Traga a perna de volta ao ponto de partida.",
+      "Alterne com a outra perna.",
+      "Balance os braços em oposição.",
+      "Termine com os pés juntos e os braços relaxados."
+     ],
+     "breath": "Respire pelo nariz e pela boca, em ritmo constante.",
+     "errors": [
+      "Curvar as costas",
+      "Tocar o chão com o peso do corpo",
+      "Travar o joelho de apoio"
+     ],
+     "fixes": [
+      "Mantenha o tronco alto",
+      "Toque com o calcanhar sem transferir o peso",
+      "Flexione levemente o joelho de apoio"
+     ],
+     "safety": "Evite pisos escorregadios; pare se sentir dor atrás do joelho.",
+     "beginner": "Faça mais devagar, com apoio de uma parede se precisar.",
+     "progression": "Aumente o ritmo e alterne com o step-touch.",
+     "dose": "3 a 5 blocos de 30 a 45 s, com 15 a 30 s de descanso."
+    },
+    {
+     "id": "cardio-shuffle",
+     "name": "Deslocamento lateral (shuffle)",
+     "level": "Base",
+     "cue": "Na posição de boxe, desloque-se para o lado com passos curtos sem cruzar os pés, mantendo a guarda.",
+     "next": "Aumente a distância e a velocidade.",
+     "support": "Sem equipamento, em piso firme e com espaço livre.",
+     "caution": "Mantenha os pés afastados e o quadril na mesma altura.",
+     "anim": "passo-lateral",
+     "obj": "Desenvolver agilidade lateral, resistência de pernas e controle da base do boxe.",
+     "caps": [
+      "agilidade",
+      "resistência muscular",
+      "footwork"
+     ],
+     "musc": "glúteos, quadríceps, adutores, abdutores e panturrilhas",
+     "start": "Posição de boxe: pés na largura dos ombros, joelhos flexionados e guarda alta.",
+     "steps": [
+      "Empurre com o pé de trás para sair para o lado.",
+      "Mova primeiro o pé do lado do deslocamento e depois o outro.",
+      "Mantenha a distância entre os pés.",
+      "Pare, e volte pelo mesmo caminho.",
+      "Retome a posição inicial."
+     ],
+     "breath": "Respire de forma regular, soltando o ar a cada parada.",
+     "errors": [
+      "Cruzar os pés",
+      "Subir e descer o quadril",
+      "Baixar a guarda"
+     ],
+     "fixes": [
+      "Mantenha os pés separados, sem cruzar",
+      "Mantenha os joelhos flexionados e o quadril estável",
+      "Segure a guarda alta durante todo o movimento"
+     ],
+     "safety": "Use piso antiderrapante e espaço de 2 a 3 metros.",
+     "beginner": "Dê 2 passos para cada lado, em ritmo lento.",
+     "progression": "Aumente a distância e acrescente um jab a cada parada.",
+     "dose": "4 a 6 rounds de 30 a 45 s, com 20 a 30 s de descanso."
+    },
+    {
+     "id": "cardio-frente-tras",
+     "name": "Deslocamento frente e trás",
+     "level": "Base",
+     "cue": "Avance e recue em passos curtos na posição de boxe, mantendo a base e a guarda.",
+     "next": "Aumente a amplitude e acrescente golpes.",
+     "support": "Sem equipamento, em piso firme e com espaço livre.",
+     "caution": "Mova o pé mais próximo da direção primeiro e não cruze os pés.",
+     "anim": "passo-a-frente",
+     "obj": "Treinar a entrada e a saída de distância e a resistência de pernas.",
+     "caps": [
+      "footwork",
+      "resistência muscular",
+      "controle corporal"
+     ],
+     "musc": "quadríceps, glúteos, panturrilhas e core",
+     "start": "Posição de boxe, joelhos flexionados e guarda alta.",
+     "steps": [
+      "Dê um passo à frente com o pé da frente.",
+      "Traga o pé de trás para recompor a base.",
+      "Dê um passo para trás com o pé de trás.",
+      "Traga o pé da frente para recompor a base.",
+      "Volte à posição inicial."
+     ],
+     "breath": "Respire de forma regular; solte o ar a cada passo para trás.",
+     "errors": [
+      "Passos longos demais",
+      "Cruzar os pés",
+      "Balançar o tronco"
+     ],
+     "fixes": [
+      "Dê passos curtos",
+      "Mantenha os pés separados",
+      "Mantenha o tronco estável sobre os quadris"
+     ],
+     "safety": "Espaço livre de 2 a 3 metros nos dois sentidos.",
+     "beginner": "Faça 2 passos para frente e 2 para trás, devagar.",
+     "progression": "Aumente o ritmo e inclua jab ao avançar.",
+     "dose": "4 a 6 rounds de 30 a 45 s, com 20 a 30 s de descanso."
+    },
+    {
+     "id": "cardio-esquiva",
+     "name": "Esquiva lateral",
+     "level": "Base",
+     "cue": "Dobre os joelhos e incline o tronco para o lado para sair da linha de um golpe imaginário, voltando à guarda.",
+     "next": "Acrescente uma resposta de golpe após a esquiva.",
+     "support": "Sem equipamento, em piso firme e com espaço livre.",
+     "caution": "O movimento vem dos joelhos e do quadril, não só da cabeça.",
+     "anim": "esquiva",
+     "obj": "Treinar a saída da linha do golpe com controle do tronco e das pernas.",
+     "caps": [
+      "coordenação",
+      "agilidade",
+      "controle corporal"
+     ],
+     "musc": "quadríceps, oblíquos, glúteos e core",
+     "start": "Posição de boxe, guarda alta e joelhos flexionados.",
+     "steps": [
+      "Imagine um golpe vindo ao rosto.",
+      "Dobre os joelhos e incline o tronco para o lado.",
+      "Mantenha a guarda alta e os olhos à frente.",
+      "Volte ao centro, na posição inicial.",
+      "Alterne os lados."
+     ],
+     "breath": "Solte o ar durante a esquiva e inspire ao voltar.",
+     "errors": [
+      "Baixar a guarda",
+      "Inclinar só a cabeça",
+      "Girar os pés sem controle"
+     ],
+     "fixes": [
+      "Mantenha as mãos junto ao rosto",
+      "Mova o tronco a partir dos joelhos",
+      "Mantenha os pés firmes no chão"
+     ],
+     "safety": "Faça devagar no início e mantenha o equilíbrio.",
+     "beginner": "Esquive só a metade do movimento, com pausa entre as repetições.",
+     "progression": "Acrescente um golpe de resposta após cada esquiva.",
+     "dose": "4 a 6 rounds de 30 a 40 s, com 20 a 30 s de descanso."
+    },
+    {
+     "id": "cardio-pivo",
+     "name": "Pivô de combate",
+     "level": "Base",
+     "cue": "Gire sobre o pé da frente, movendo o pé de trás em arco, mantendo a guarda.",
+     "next": "Aumente a velocidade e acrescente golpes na saída.",
+     "support": "Sem equipamento, em piso firme e com espaço livre.",
+     "caution": "Gire sobre a ponta do pé da frente e mantenha os joelhos flexionados.",
+     "anim": "pivo",
+     "obj": "Treinar a mudança de ângulo com equilíbrio e controle do eixo.",
+     "caps": [
+      "equilíbrio",
+      "footwork",
+      "controle corporal"
+     ],
+     "musc": "glúteos, quadríceps, panturrilhas e core",
+     "start": "Posição de boxe, joelhos flexionados e guarda alta.",
+     "steps": [
+      "Apoie o peso na ponta do pé da frente.",
+      "Leve o pé de trás em arco, girando o corpo.",
+      "Mantenha a guarda e o olhar à frente.",
+      "Pare no novo ângulo e recomponha a base.",
+      "Volte girando para o outro lado."
+     ],
+     "breath": "Respire de forma regular; solte o ar durante o giro.",
+     "errors": [
+      "Perder o equilíbrio",
+      "Girar com o corpo reto",
+      "Baixar a guarda"
+     ],
+     "fixes": [
+      "Dê giros curtos e controlados",
+      "Mantenha os joelhos flexionados",
+      "Segure a guarda alta durante todo o giro"
+     ],
+     "safety": "Use piso liso e firme e espaço de 2 metros; pare se sentir tontura.",
+     "beginner": "Gire apenas 45° e devagar.",
+     "progression": "Gire 90° e acrescente um jab na saída.",
+     "dose": "4 a 6 rounds de 30 a 40 s, com 20 a 30 s de descanso."
+    },
+    {
+     "id": "cardio-sombra",
+     "name": "Sombra de jab e direto",
+     "level": "Base",
+     "cue": "Alterne jab e direto no ar, voltando à guarda a cada golpe, com joelhos flexionados.",
+     "next": "Acrescente deslocamento entre as sequências.",
+     "support": "Sem equipamento, em piso firme e com espaço livre.",
+     "caution": "Mantenha a guarda e o retorno rápido dos golpes.",
+     "anim": "combo-1-2",
+     "obj": "Desenvolver resistência específica de rounds e a coordenação do golpe com o giro do quadril.",
+     "caps": [
+      "resistência específica",
+      "coordenação",
+      "controle corporal"
+     ],
+     "musc": "deltoides, tríceps, core, glúteos e panturrilhas",
+     "start": "Posição de boxe, joelhos flexionados e guarda alta.",
+     "steps": [
+      "Solte o jab em linha reta e volte à guarda.",
+      "Gire o quadril e solte o direto.",
+      "Volte à guarda após cada golpe.",
+      "Repita em ritmo constante.",
+      "Termine na posição inicial."
+     ],
+     "breath": "Solte o ar a cada golpe e inspire ao voltar à guarda.",
+     "errors": [
+      "Armar o golpe com o braço",
+      "Esquecer a guarda",
+      "Prender o ar"
+     ],
+     "fixes": [
+      "Gire o quadril e solte o golpe em linha reta",
+      "Volte a mão pelo mesmo caminho",
+      "Expire em cada golpe"
+     ],
+     "safety": "Faça sem esticar o cotovelo por completo, para proteger a articulação.",
+     "beginner": "Faça só o jab, devagar.",
+     "progression": "Acrescente o gancho e o deslocamento.",
+     "dose": "4 a 6 rounds de 40 a 60 s, com 20 a 30 s de descanso."
+    },
+    {
+     "id": "cardio-bracos",
+     "name": "Círculos com os braços",
+     "level": "Iniciante",
+     "cue": "Faça círculos amplos e controlados com os braços para frente e para trás.",
+     "next": "Aumente a amplitude e a velocidade com controle.",
+     "support": "Sem equipamento, em piso firme e com espaço livre.",
+     "caution": "Mantenha o pescoço relaxado e não force a articulação.",
+     "anim": "aquec-ombros",
+     "obj": "Aquecer e mobilizar os ombros antes dos golpes.",
+     "caps": [
+      "mobilidade de ombros",
+      "coordenação",
+      "aquecimento"
+     ],
+     "musc": "deltoides, manguito rotador e trapézio",
+     "start": "Em pé, pés na largura dos ombros e braços soltos ao lado do corpo.",
+     "steps": [
+      "Eleve os braços para frente em um círculo grande.",
+      "Passe por cima da cabeça e volte pelas costas.",
+      "Complete o círculo de forma controlada.",
+      "Repita para trás.",
+      "Termine com os braços relaxados."
+     ],
+     "breath": "Respire de forma regular, sem prender o ar.",
+     "errors": [
+      "Fazer círculos pequenos e rápidos",
+      "Levantar os ombros até as orelhas",
+      "Arquear a lombar"
+     ],
+     "fixes": [
+      "Faça círculos amplos e lentos",
+      "Mantenha os ombros baixos",
+      "Contraia levemente o abdômen"
+     ],
+     "safety": "Pare se sentir dor aguda no ombro.",
+     "beginner": "Faça círculos menores, com os cotovelos dobrados.",
+     "progression": "Aumente a amplitude e a velocidade com controle.",
+     "dose": "2 a 3 séries de 10 voltas, para frente e para trás."
+    },
+    {
+     "id": "cardio-sombra-multi",
+     "name": "Shadow Boxing com deslocamentos multidirecionais",
+     "level": "avançado",
+     "cue": "Faça sombra de boxe mudando de direção a cada sequência: frente, trás, laterais e diagonais.",
+     "next": "Encadeie mais direções sem parar o movimento.",
+     "support": "Chão firme e antiderrapante.",
+     "caution": "Mantenha a guarda e os pés sem cruzar.",
+     "obj": "Desenvolver resistência específica de rounds, footwork e coordenação em várias direções.",
+     "caps": [
+      "resistência específica",
+      "footwork",
+      "coordenação"
+     ],
+     "musc": "deltoides, tríceps, core, glúteos, quadríceps e panturrilhas",
+     "start": "Posição de boxe, joelhos flexionados e guarda alta, com espaço livre ao redor.",
+     "steps": [
+      "Solte uma sequência curta de golpes.",
+      "Desloque-se em uma direção com passos curtos.",
+      "Volte à guarda e solte outra sequência.",
+      "Mude de direção a cada sequência.",
+      "Termine na posição inicial."
+     ],
+     "breath": "Solte o ar a cada golpe e respire de forma regular.",
+     "errors": [
+      "Cruzar os pés",
+      "Baixar a guarda ao andar",
+      "Perder o equilíbrio"
+     ],
+     "fixes": [
+      "Mantenha os pés separados",
+      "Mantenha as mãos junto ao rosto",
+      "Dê passos curtos"
+     ],
+     "safety": "Use piso antiderrapante e espaço livre de 3 metros.",
+     "beginner": "Faça poucas direções, devagar, com sequências de 2 golpes.",
+     "progression": "Aumente a velocidade e o número de direções.",
+     "dose": "4 a 6 rounds de 40 a 60 s, com 20 a 30 s de descanso.",
+     "prereq": "Pré-requisito: sombra de jab e direto e deslocamentos (já no catálogo). Assistência: faça só frente e trás, devagar.",
+     "anim": "combo-1-2"
+    },
+    {
+     "id": "cardio-lstep",
+     "name": "Footwork em L (L-Step)",
+     "level": "avançado",
+     "cue": "Dê um passo à frente e outro em ângulo, formando um L, mantendo a base e a guarda.",
+     "next": "Aumente o ritmo e encadeie com golpes.",
+     "support": "Chão firme e antiderrapante.",
+     "caution": "Mantenha a base e não cruze os pés.",
+     "obj": "Treinar a mudança de ângulo com equilíbrio e precisão.",
+     "caps": [
+      "footwork",
+      "agilidade",
+      "equilíbrio"
+     ],
+     "musc": "glúteos, quadríceps, panturrilhas e core",
+     "start": "Posição de boxe, joelhos flexionados e guarda alta.",
+     "steps": [
+      "Dê um passo curto à frente.",
+      "Dê um passo em ângulo de cerca de 90°.",
+      "Recomponha a base e a guarda.",
+      "Volte pelo mesmo caminho.",
+      "Alterne o lado."
+     ],
+     "breath": "Respire de forma regular e solte o ar a cada passo.",
+     "errors": [
+      "Passos longos demais",
+      "Cruzar os pés",
+      "Baixar a guarda"
+     ],
+     "fixes": [
+      "Dê passos curtos",
+      "Mantenha os pés separados",
+      "Segure a guarda alta"
+     ],
+     "safety": "Use piso antiderrapante e espaço livre.",
+     "beginner": "Faça devagar e marque o L no chão com fita.",
+     "progression": "Aumente a velocidade e acrescente um jab na saída.",
+     "dose": "4 a 6 rounds de 30 a 45 s, com 20 a 30 s de descanso.",
+     "prereq": "Pré-requisito: deslocamentos frente e trás e laterais (já no catálogo). Assistência: marque o L no chão.",
+     "anim": "l-step"
+    },
+    {
+     "id": "cardio-pivos-rapidos",
+     "name": "Pivôs e mudanças rápidas de direção",
+     "level": "avançado",
+     "cue": "Encadeie pivôs e mudanças rápidas de direção, mantendo o equilíbrio e a guarda.",
+     "next": "Aumente a velocidade e o número de giros em sequência.",
+     "support": "Chão firme e antiderrapante.",
+     "caution": "Evolução do pivô básico (já no catálogo); evite se sentir tontura.",
+     "obj": "Treinar mudanças rápidas de direção com controle do eixo.",
+     "caps": [
+      "agilidade",
+      "equilíbrio",
+      "controle corporal"
+     ],
+     "musc": "glúteos, quadríceps, panturrilhas e core",
+     "start": "Posição de boxe, joelhos flexionados e guarda alta.",
+     "steps": [
+      "Faça um pivô de 45° para um lado.",
+      "Mude de direção e pivote para o outro lado.",
+      "Mantenha os joelhos flexionados e a guarda alta.",
+      "Encadeie 3 a 4 giros.",
+      "Volte à posição inicial."
+     ],
+     "breath": "Respire de forma regular, soltando o ar a cada giro.",
+     "errors": [
+      "Girar com o corpo reto",
+      "Perder o equilíbrio",
+      "Baixar a guarda"
+     ],
+     "fixes": [
+      "Mantenha os joelhos flexionados",
+      "Faça giros curtos e controlados",
+      "Segure a guarda alta"
+     ],
+     "safety": "Use piso liso e firme e pare se sentir tontura.",
+     "beginner": "Faça um pivô por vez, com pausa entre eles.",
+     "progression": "Aumente a velocidade e acrescente golpes.",
+     "dose": "4 a 6 rounds de 30 a 40 s, com 20 a 30 s de descanso.",
+     "prereq": "Pré-requisito: pivô de combate (já no catálogo). Assistência: giros de 45° e com pausa.",
+     "anim": "pivo"
+    },
+    {
+     "id": "cardio-skater-jump",
+     "name": "Saltos laterais explosivos (Skater Jumps)",
+     "level": "avançado",
+     "cue": "Salte de lado a lado aterrissando numa perna, com o tronco levemente inclinado.",
+     "next": "Aumente a distância do salto e a velocidade.",
+     "support": "Chão firme e antiderrapante.",
+     "caution": "Aterrisse com o joelho flexionado e alinhado ao pé.",
+     "obj": "Desenvolver potência lateral, equilíbrio e resistência.",
+     "caps": [
+      "potência",
+      "agilidade",
+      "equilíbrio"
+     ],
+     "musc": "glúteos, quadríceps, adutores, panturrilhas e core",
+     "start": "Em pé, joelhos levemente flexionados e tronco inclinado à frente.",
+     "steps": [
+      "Empurre com uma perna para saltar para o lado.",
+      "Aterrisse na outra perna, com o joelho flexionado.",
+      "Leve o outro pé atrás, sem tocar o chão.",
+      "Salte de volta para o outro lado.",
+      "Mantenha o ritmo controlado."
+     ],
+     "breath": "Respire de forma curta e regular.",
+     "errors": [
+      "Aterrissar com a perna rígida",
+      "Joelho para dentro",
+      "Saltar longe demais"
+     ],
+     "fixes": [
+      "Flexione o joelho ao aterrissar",
+      "Alinhe o joelho com o pé",
+      "Comece com saltos curtos"
+     ],
+     "safety": "Use piso antiderrapante e calçado firme; pare se sentir dor no joelho ou tornozelo.",
+     "beginner": "Faça passos laterais sem saltar (skater steps).",
+     "progression": "Aumente a distância e a velocidade.",
+     "dose": "4 a 6 séries de 20 a 30 s, com 30 s de descanso.",
+     "prereq": "Pré-requisito: deslocamento lateral e agachamento unilateral com apoio. Assistência: faça sem salto, com passos laterais.",
+     "anim": "mov-skater"
+    },
+    {
+     "id": "cardio-burpee-lateral",
+     "name": "Burpee com deslocamento lateral",
+     "level": "avançado",
+     "cue": "Faça o burpee e, ao saltar, desloque-se para o lado, alternando as direções.",
+     "next": "Aumente o ritmo e o número de repetições mantendo a técnica.",
+     "support": "Chão firme e antiderrapante.",
+     "caution": "Intenso para punhos, ombros e joelhos; reduza o ritmo se a técnica cair.",
+     "obj": "Elevar a frequência cardíaca com um exercício de corpo inteiro e mudança de direção.",
+     "caps": [
+      "resistência cardiovascular",
+      "potência",
+      "coordenação"
+     ],
+     "musc": "quadríceps, glúteos, peitoral, ombros, tríceps e core",
+     "start": "Em pé, pés na largura dos ombros.",
+     "steps": [
+      "Agache e apoie as mãos no chão.",
+      "Salte os pés para trás até a posição de prancha.",
+      "Traga os pés de volta perto das mãos.",
+      "Salte para cima, deslocando-se para o lado.",
+      "Aterrisse e repita para o outro lado."
+     ],
+     "breath": "Expire ao saltar e inspire ao agachar.",
+     "errors": [
+      "Quadril caído na prancha",
+      "Aterrissar com as pernas rígidas",
+      "Perder o ritmo"
+     ],
+     "fixes": [
+      "Contraia abdômen e glúteos na prancha",
+      "Flexione os joelhos ao aterrissar",
+      "Reduza a velocidade para manter a técnica"
+     ],
+     "safety": "Use piso antiderrapante; pare se sentir dor nos punhos, ombros ou joelhos.",
+     "beginner": "Faça sem o salto, dando um passo para trás e um passo para o lado.",
+     "progression": "Acrescente a flexão no fundo e aumente o ritmo.",
+     "dose": "4 a 6 séries de 20 a 40 s, com 30 s de descanso.",
+     "prereq": "Pré-requisito: prancha, agachamento e saltos simples. Assistência: faça sem salto e sem flexão.",
+     "anim": "x2d-burpee-lateral"
+    }
+   ]
+  }
+ ],
+ "usage": {
+  "selection": "Mostrar as 10 posições de cada grupo. Para o grupo pull, renderizar variants[mode] e esconder a variante do outro modo. Assim, a escolha altera os exercícios visíveis.",
+  "progression": "Só avançar para a variação seguinte quando a atual for estável, controlada e sem dor. Aumentar uma variável por vez: amplitude, repetições, tempo ou alavanca.",
+  "safety": "Começar com volume baixo e respirar durante o esforço. Parar diante de dor aguda, tontura ou formigamento. Na opção barra/apoio, usar somente estrutura fixa e testada; nunca improvisar com mesa, cadeira, porta, maçaneta ou toalha."
+ }
+}
