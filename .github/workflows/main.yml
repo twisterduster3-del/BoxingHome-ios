@@ -26,7 +26,7 @@ jobs:
       - name: Sincronizar Capacitor
         run: npx cap sync ios
 
-      - name: Compilar aplicativo
+            - name: Compilar aplicativo
         run: |
           xcodebuild \
             -workspace ios/App/App.xcworkspace \
